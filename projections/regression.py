@@ -1,14 +1,13 @@
 """Command line program for regression of CMIP data against GMST."""
 
+import re
 import argparse
+import yaml
+from pathlib import Path
 
 import numpy as np
 import xarray as xr
-
-import cmip_file_lists
-
-
-cmip_files = cmip_file_lists.cmip_files
+import cmdline_provenance as cmdprov
 
 
 def annual_aggregation(da):
@@ -42,14 +41,13 @@ def seasonal_aggregation(da):
     return da_out_list
 
 
-def temporal_aggregation(model, project):
+def temporal_aggregation(infiles, project):
     """Read and temporally aggregate precipitation data"""
 
-    runs = list(cmip_files[project]['pr'][model].keys())
     da_list = []
-    for run in runs:
-        infiles = cmip_files[project]['pr'][model][run]
-        ds = xr.open_mfdataset(infiles, combine="nested", concat_dim="time")
+    for run_file_group in infiles:
+        run = get_run(run_file_group[0], project)
+        ds = xr.open_mfdataset(run_file_group, combine="nested", concat_dim="time")
         ds = ds.drop_duplicates(dim="time")
         ds['pr'] = ds['pr'] * 86400
         ds['pr'] = ds['pr'] * ds.time.dt.days_in_month
@@ -64,14 +62,13 @@ def temporal_aggregation(model, project):
     return da
 
 
-def calc_annual_gmst(model, project):
+def calc_annual_gmst(infiles, project):
     """Read surface temperature data and calculate annual global mean surface temperature timeseries"""
 
-    runs = list(cmip_files[project]['tas'][model].keys())
     da_list = []
-    for run in runs:
-        infiles = cmip_files[project]['tas'][model][run]
-        ds = xr.open_mfdataset(infiles, combine="nested", concat_dim="time")
+    for run_file_group in infiles:
+        run = get_run(run_file_group[0], project)
+        ds = xr.open_mfdataset(run_file_group, combine="nested", concat_dim="time")
         ds = ds.drop_duplicates(dim="time")
     
         spatial_weights = np.cos(np.deg2rad(ds['lat']))
@@ -126,28 +123,71 @@ def linear_regression(da_pr, da_pr_ave, annual_gmst):
     return output_ds
 
 
+def unpack_files(file_list, var, experiment):
+    """Unpack the file list YAML file for a given variable and experiment."""
+
+    with open(file_list, 'r') as reader:
+        file_dict = yaml.load(reader, Loader=yaml.BaseLoader)
+
+    hist_files = file_dict[var]['historical']
+    future_files = file_dict[var][experiment]
+    file_list_zipped = list(zip(hist_files, future_files))
+
+    return file_list_zipped
+
+
+def get_run(file_path, project):
+    """Get the run from the file name."""
+
+    run_pattern = {
+        'CMIP7': 'r\d+i\dp\df\d',
+        'CMIP6': 'r\d+i\dp\df\d',
+        'CMIP5': 'r\d+i\dp\d',
+    }
+    file_name = Path(file_path).name
+    match = re.search(run_pattern[project], file_name)
+    assert match, f'Could not extract run from file name: {file_name}'
+    run = match.group()
+    
+    return run 
+
+
+def get_details(file_list):
+    """Get details from the name of the file list file"""
+
+    file_list_path = Path(file_list)
+    project, model = file_list_path.name.split('.')[0].split('_')
+    project_to_experiment = {
+        'CMIP7': 'scen7-h',
+    }
+    experiment = project_to_experiment[project]
+
+    return project, model, experiment
+
+
 def main(args):
     """Run the program."""
 
-    project = cmip_file_lists.model_to_project[args.model]
-    experiment = cmip_file_lists.project_to_experiment[project]
+    project, model, experiment = get_details(args.file_list)
 
-    da_pr = temporal_aggregation(args.model, project)
+    pr_files = unpack_files(args.file_list, 'pr', experiment)
+    da_pr = temporal_aggregation(pr_files, project)
     da_pr = da_pr.compute()
-
     da_pr_ave = da_pr.mean(dim=('run', 'year'), keep_attrs=True)
 
-    annual_gmst = calc_annual_gmst(args.model, project)
+    tas_files = unpack_files(args.file_list, 'tas', experiment)
+    annual_gmst = calc_annual_gmst(tas_files, project)
     annual_gmst = annual_gmst.compute()
 
     pr_vs_gmst = linear_regression(da_pr, da_pr_ave, annual_gmst)
     
     pr_vs_gmst.attrs['project'] = project 
-    pr_vs_gmst.attrs['model'] = args.model
+    pr_vs_gmst.attrs['model'] = model
     pr_vs_gmst.attrs['experiment'] = experiment
     pr_vs_gmst.attrs['runs'] = ', '.join(da_pr['run'].values)
-    
-    outfile = f'/g/data/xv83/dbi599/cmip7-first-look/pr-vs-gmst_{project}_{args.model}_{experiment}.nc'
+    history_log = cmdprov.new_log(code_url='https://github.com/AusClimateService/cmip7-first-look')
+    pr_vs_gmst.attrs['history'] = history_log
+    outfile = f'/g/data/xv83/dbi599/cmip7-first-look/pr-vs-gmst_{project}_{model}_{experiment}.nc'
     pr_vs_gmst.to_netcdf(outfile)
     print(outfile)
 
@@ -158,8 +198,11 @@ if __name__ == '__main__':
         argument_default=argparse.SUPPRESS,
         formatter_class=argparse.RawDescriptionHelpFormatter
     )
-    models = list(cmip_file_lists.model_to_project.keys())
-    parser.add_argument("model", type=str, choices=models, help="model name")
+    parser.add_argument(
+        "file_list",
+        type=str,
+        help="file list for a given model (YAML file named CMIP?_<model>.yml)"
+    )
     args = parser.parse_args()
     main(args)
 
