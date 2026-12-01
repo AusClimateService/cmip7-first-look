@@ -1,0 +1,15 @@
+pr:
+  historical:
+    - /g/data/lp01/CMIP6/CMIP/CAMS/CAMS-CSM1-0/historical/r1i1p1f1/Amon/pr/gr1.5/v20190708/pr_Amon_CAMS-CSM1-0_historical_r1i1p1f1_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/CAMS/CAMS-CSM1-0/historical/r2i1p1f1/Amon/pr/gr1.5/v20190829/pr_Amon_CAMS-CSM1-0_historical_r2i1p1f1_gr1.5_185001-201412.nc
+  ssp585:
+    - /g/data/lp01/CMIP6/ScenarioMIP/CAMS/CAMS-CSM1-0/ssp585/r1i1p1f1/Amon/pr/gr1.5/v20190708/pr_Amon_CAMS-CSM1-0_ssp585_r1i1p1f1_gr1.5_201501-209912.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/CAMS/CAMS-CSM1-0/ssp585/r2i1p1f1/Amon/pr/gr1.5/v20190924/pr_Amon_CAMS-CSM1-0_ssp585_r2i1p1f1_gr1.5_201501-209912.nc
+tas:
+  historical:
+    - /g/data/lp01/CMIP6/CMIP/CAMS/CAMS-CSM1-0/historical/r1i1p1f1/Amon/tas/gr1.5/v20190708/tas_Amon_CAMS-CSM1-0_historical_r1i1p1f1_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/CAMS/CAMS-CSM1-0/historical/r2i1p1f1/Amon/tas/gr1.5/v20190829/tas_Amon_CAMS-CSM1-0_historical_r2i1p1f1_gr1.5_185001-201412.nc
+  ssp585:
+    - /g/data/lp01/CMIP6/ScenarioMIP/CAMS/CAMS-CSM1-0/ssp585/r1i1p1f1/Amon/tas/gr1.5/v20190708/tas_Amon_CAMS-CSM1-0_ssp585_r1i1p1f1_gr1.5_201501-209912.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/CAMS/CAMS-CSM1-0/ssp585/r2i1p1f1/Amon/tas/gr1.5/v20190924/tas_Amon_CAMS-CSM1-0_ssp585_r2i1p1f1_gr1.5_201501-209912.nc
+
