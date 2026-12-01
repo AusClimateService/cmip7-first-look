@@ -1,0 +1,1 @@
+- CMIP6, AWI-CM-1-1-MR fails with an error

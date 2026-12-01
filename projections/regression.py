@@ -10,6 +10,9 @@ import xarray as xr
 import cmdline_provenance as cmdprov
 
 
+cmip7_esm_models = ['EC-Earth3-ESM-1-1',]
+
+
 def annual_aggregation(da):
     """Annual aggregation of monthly data"""
 
@@ -123,13 +126,14 @@ def linear_regression(da_pr, da_pr_ave, annual_gmst):
     return output_ds
 
 
-def unpack_files(file_list, var, experiment):
+def unpack_files(file_list, var, model, experiment):
     """Unpack the file list YAML file for a given variable and experiment."""
 
     with open(file_list, 'r') as reader:
         file_dict = yaml.load(reader, Loader=yaml.BaseLoader)
 
-    hist_files = file_dict[var]['historical']
+    hist_exp = 'esm-hist' if model in cmip7_esm_models else 'historical'
+    hist_files = file_dict[var][hist_exp]
     future_files = file_dict[var][experiment]
     file_list_zipped = list(zip(hist_files, future_files))
 
@@ -157,11 +161,16 @@ def get_details(file_list):
 
     file_list_path = Path(file_list)
     project, model = file_list_path.name.split('.')[0].split('_')
-    project_to_experiment = {
-        'CMIP7': 'scen7-h',
-    }
-    experiment = project_to_experiment[project]
-
+    if model in cmip7_esm_models:
+        experiment = 'esm-scen7-h'
+    else:
+        project_to_experiment = {
+            'CMIP7': 'scen7-h',
+            'CMIP6': 'ssp585',
+            'CMIP5': 'rcp85',
+        }
+        experiment = project_to_experiment[project]
+    
     return project, model, experiment
 
 
@@ -170,12 +179,12 @@ def main(args):
 
     project, model, experiment = get_details(args.file_list)
 
-    pr_files = unpack_files(args.file_list, 'pr', experiment)
+    pr_files = unpack_files(args.file_list, 'pr', model, experiment)
     da_pr = temporal_aggregation(pr_files, project)
     da_pr = da_pr.compute()
     da_pr_ave = da_pr.mean(dim=('run', 'year'), keep_attrs=True)
 
-    tas_files = unpack_files(args.file_list, 'tas', experiment)
+    tas_files = unpack_files(args.file_list, 'tas', model, experiment)
     annual_gmst = calc_annual_gmst(tas_files, project)
     annual_gmst = annual_gmst.compute()
 
