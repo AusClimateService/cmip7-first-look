@@ -1,0 +1,27 @@
+pr:
+  historical:
+  rcp85:
+    - /g/data/lp01/CMIP5/combined/CSIRO-QCCCE/CSIRO-Mk3-6-0/rcp85/mon/atmos/Amon/r1i1p1/v20110518/pr/pr_Amon_CSIRO-Mk3-6-0_rcp85_r1i1p1_gr1.5_200601-230012.nc
+    - /g/data/lp01/CMIP5/combined/CSIRO-QCCCE/CSIRO-Mk3-6-0/rcp85/mon/atmos/Amon/r2i1p1/v20110518/pr/pr_Amon_CSIRO-Mk3-6-0_rcp85_r2i1p1_gr1.5_200601-230012.nc
+    - /g/data/lp01/CMIP5/combined/CSIRO-QCCCE/CSIRO-Mk3-6-0/rcp85/mon/atmos/Amon/r3i1p1/v20110518/pr/pr_Amon_CSIRO-Mk3-6-0_rcp85_r3i1p1_gr1.5_200601-230012.nc
+    - /g/data/lp01/CMIP5/combined/CSIRO-QCCCE/CSIRO-Mk3-6-0/rcp85/mon/atmos/Amon/r4i1p1/v20110518/pr/pr_Amon_CSIRO-Mk3-6-0_rcp85_r4i1p1_gr1.5_200601-210012.nc
+    - /g/data/lp01/CMIP5/combined/CSIRO-QCCCE/CSIRO-Mk3-6-0/rcp85/mon/atmos/Amon/r5i1p1/v20110518/pr/pr_Amon_CSIRO-Mk3-6-0_rcp85_r5i1p1_gr1.5_200601-210012.nc
+    - /g/data/lp01/CMIP5/combined/CSIRO-QCCCE/CSIRO-Mk3-6-0/rcp85/mon/atmos/Amon/r6i1p1/v20110518/pr/pr_Amon_CSIRO-Mk3-6-0_rcp85_r6i1p1_gr1.5_200601-210012.nc
+    - /g/data/lp01/CMIP5/combined/CSIRO-QCCCE/CSIRO-Mk3-6-0/rcp85/mon/atmos/Amon/r7i1p1/v20110518/pr/pr_Amon_CSIRO-Mk3-6-0_rcp85_r7i1p1_gr1.5_200601-210012.nc
+    - /g/data/lp01/CMIP5/combined/CSIRO-QCCCE/CSIRO-Mk3-6-0/rcp85/mon/atmos/Amon/r8i1p1/v20110518/pr/pr_Amon_CSIRO-Mk3-6-0_rcp85_r8i1p1_gr1.5_200601-210012.nc
+    - /g/data/lp01/CMIP5/combined/CSIRO-QCCCE/CSIRO-Mk3-6-0/rcp85/mon/atmos/Amon/r9i1p1/v20110518/pr/pr_Amon_CSIRO-Mk3-6-0_rcp85_r9i1p1_gr1.5_200601-210012.nc
+    - /g/data/lp01/CMIP5/combined/CSIRO-QCCCE/CSIRO-Mk3-6-0/rcp85/mon/atmos/Amon/r10i1p1/v20110518/pr/pr_Amon_CSIRO-Mk3-6-0_rcp85_r10i1p1_gr1.5_200601-210012.nc
+tas:
+  historical:
+  rcp85:
+    - /g/data/lp01/CMIP5/combined/CSIRO-QCCCE/CSIRO-Mk3-6-0/rcp85/mon/atmos/Amon/r1i1p1/v20110518/tas/tas_Amon_CSIRO-Mk3-6-0_rcp85_r1i1p1_gr1.5_200601-230012.nc
+    - /g/data/lp01/CMIP5/combined/CSIRO-QCCCE/CSIRO-Mk3-6-0/rcp85/mon/atmos/Amon/r2i1p1/v20110518/tas/tas_Amon_CSIRO-Mk3-6-0_rcp85_r2i1p1_gr1.5_200601-230012.nc
+    - /g/data/lp01/CMIP5/combined/CSIRO-QCCCE/CSIRO-Mk3-6-0/rcp85/mon/atmos/Amon/r3i1p1/v20110518/tas/tas_Amon_CSIRO-Mk3-6-0_rcp85_r3i1p1_gr1.5_200601-230012.nc
+    - /g/data/lp01/CMIP5/combined/CSIRO-QCCCE/CSIRO-Mk3-6-0/rcp85/mon/atmos/Amon/r4i1p1/v20110518/tas/tas_Amon_CSIRO-Mk3-6-0_rcp85_r4i1p1_gr1.5_200601-210012.nc
+    - /g/data/lp01/CMIP5/combined/CSIRO-QCCCE/CSIRO-Mk3-6-0/rcp85/mon/atmos/Amon/r5i1p1/v20110518/tas/tas_Amon_CSIRO-Mk3-6-0_rcp85_r5i1p1_gr1.5_200601-210012.nc
+    - /g/data/lp01/CMIP5/combined/CSIRO-QCCCE/CSIRO-Mk3-6-0/rcp85/mon/atmos/Amon/r6i1p1/v20110518/tas/tas_Amon_CSIRO-Mk3-6-0_rcp85_r6i1p1_gr1.5_200601-210012.nc
+    - /g/data/lp01/CMIP5/combined/CSIRO-QCCCE/CSIRO-Mk3-6-0/rcp85/mon/atmos/Amon/r7i1p1/v20110518/tas/tas_Amon_CSIRO-Mk3-6-0_rcp85_r7i1p1_gr1.5_200601-210012.nc
+    - /g/data/lp01/CMIP5/combined/CSIRO-QCCCE/CSIRO-Mk3-6-0/rcp85/mon/atmos/Amon/r8i1p1/v20110518/tas/tas_Amon_CSIRO-Mk3-6-0_rcp85_r8i1p1_gr1.5_200601-210012.nc
+    - /g/data/lp01/CMIP5/combined/CSIRO-QCCCE/CSIRO-Mk3-6-0/rcp85/mon/atmos/Amon/r9i1p1/v20110518/tas/tas_Amon_CSIRO-Mk3-6-0_rcp85_r9i1p1_gr1.5_200601-210012.nc
+    - /g/data/lp01/CMIP5/combined/CSIRO-QCCCE/CSIRO-Mk3-6-0/rcp85/mon/atmos/Amon/r10i1p1/v20110518/tas/tas_Amon_CSIRO-Mk3-6-0_rcp85_r10i1p1_gr1.5_200601-210012.nc
+

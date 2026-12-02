@@ -1,0 +1,10 @@
+pr:
+  historical:
+    - /g/data/lp01/CMIP5/combined/CSIRO-BOM/ACCESS1-0/historical/mon/atmos/Amon/r1i1p1/v20120727/pr/pr_Amon_ACCESS1-0_historical_r1i1p1_gr1.5_185001-200512.nc
+  rcp85:
+    - /g/data/lp01/CMIP5/combined/CSIRO-BOM/ACCESS1-0/rcp85/mon/atmos/Amon/r1i1p1/v20120727/pr/pr_Amon_ACCESS1-0_rcp85_r1i1p1_gr1.5_200601-210012.nc
+tas:
+  historical:
+    - /g/data/lp01/CMIP5/combined/CSIRO-BOM/ACCESS1-0/historical/mon/atmos/Amon/r1i1p1/v20120727/tas/tas_Amon_ACCESS1-0_historical_r1i1p1_gr1.5_185001-200512.nc
+  rcp85:
+    - /g/data/lp01/CMIP5/combined/CSIRO-BOM/ACCESS1-0/rcp85/mon/atmos/Amon/r1i1p1/v20120727/tas/tas_Amon_ACCESS1-0_rcp85_r1i1p1_gr1.5_200601-210012.nc

@@ -1,0 +1,10 @@
+pr:
+  historical:
+    - /g/data/lp01/CMIP6/CMIP/CAS/FGOALS-f3-L/historical/r1i1p1f1/Amon/pr/gr1.5/v20190927/pr_Amon_FGOALS-f3-L_historical_r1i1p1f1_gr1.5_185001-201412.nc
+  ssp585:
+    - /g/data/lp01/CMIP6/ScenarioMIP/CAS/FGOALS-f3-L/ssp585/r1i1p1f1/Amon/pr/gr1.5/v20191013/pr_Amon_FGOALS-f3-L_ssp585_r1i1p1f1_gr1.5_201501-210012.nc
+tas:
+  historical:
+    - /g/data/lp01/CMIP6/CMIP/CAS/FGOALS-f3-L/historical/r1i1p1f1/Amon/tas/gr1.5/v20190927/tas_Amon_FGOALS-f3-L_historical_r1i1p1f1_gr1.5_185001-201412.nc 
+  ssp585:
+    - /g/data/lp01/CMIP6/ScenarioMIP/CAS/FGOALS-f3-L/ssp585/r1i1p1f1/Amon/tas/gr1.5/v20191013/tas_Amon_FGOALS-f3-L_ssp585_r1i1p1f1_gr1.5_201501-210012.nc 

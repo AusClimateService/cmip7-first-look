@@ -1,0 +1,27 @@
+pr:
+  historical:
+    - /g/data/lp01/CMIP5/combined/CNRM-CERFACS/CNRM-CM5/historical/mon/atmos/Amon/r1i1p1/v20110901/pr/pr_Amon_CNRM-CM5_historical_r1i1p1_gr1.5_185001-200512.nc
+    - /g/data/lp01/CMIP5/combined/CNRM-CERFACS/CNRM-CM5/historical/mon/atmos/Amon/r2i1p1/v20110901/pr/pr_Amon_CNRM-CM5_historical_r2i1p1_gr1.5_185001-200512.nc
+    - /g/data/lp01/CMIP5/combined/CNRM-CERFACS/CNRM-CM5/historical/mon/atmos/Amon/r4i1p1/v20110901/pr/pr_Amon_CNRM-CM5_historical_r4i1p1_gr1.5_185001-200512.nc
+    - /g/data/lp01/CMIP5/combined/CNRM-CERFACS/CNRM-CM5/historical/mon/atmos/Amon/r6i1p1/v20110901/pr/pr_Amon_CNRM-CM5_historical_r6i1p1_gr1.5_185001-200512.nc
+    - /g/data/lp01/CMIP5/combined/CNRM-CERFACS/CNRM-CM5/historical/mon/atmos/Amon/r10i1p1/v20110901/pr/pr_Amon_CNRM-CM5_historical_r10i1p1_gr1.5_185001-200512.nc
+  rcp85:
+    - /g/data/lp01/CMIP5/combined/CNRM-CERFACS/CNRM-CM5/rcp85/mon/atmos/Amon/r1i1p1/v20110930/pr/pr_Amon_CNRM-CM5_rcp85_r1i1p1_gr1.5_200601-230012.nc
+    - /g/data/lp01/CMIP5/combined/CNRM-CERFACS/CNRM-CM5/rcp85/mon/atmos/Amon/r2i1p1/v20110915/pr/pr_Amon_CNRM-CM5_rcp85_r2i1p1_gr1.5_200601-210012.nc
+    - /g/data/lp01/CMIP5/combined/CNRM-CERFACS/CNRM-CM5/rcp85/mon/atmos/Amon/r4i1p1/v20110915/pr/pr_Amon_CNRM-CM5_rcp85_r4i1p1_gr1.5_200601-210012.nc
+    - /g/data/lp01/CMIP5/combined/CNRM-CERFACS/CNRM-CM5/rcp85/mon/atmos/Amon/r6i1p1/v20110915/pr/pr_Amon_CNRM-CM5_rcp85_r6i1p1_gr1.5_200601-210012.nc
+    - /g/data/lp01/CMIP5/combined/CNRM-CERFACS/CNRM-CM5/rcp85/mon/atmos/Amon/r10i1p1/v20110915/pr/pr_Amon_CNRM-CM5_rcp85_r10i1p1_gr1.5_200601-210012.nc
+tas:
+  historical:
+    - /g/data/lp01/CMIP5/combined/CNRM-CERFACS/CNRM-CM5/historical/mon/atmos/Amon/r1i1p1/v20110901/tas/tas_Amon_CNRM-CM5_historical_r1i1p1_gr1.5_185001-200512.nc
+    - /g/data/lp01/CMIP5/combined/CNRM-CERFACS/CNRM-CM5/historical/mon/atmos/Amon/r2i1p1/v20110901/tas/tas_Amon_CNRM-CM5_historical_r2i1p1_gr1.5_185001-200512.nc
+    - /g/data/lp01/CMIP5/combined/CNRM-CERFACS/CNRM-CM5/historical/mon/atmos/Amon/r4i1p1/v20110901/tas/tas_Amon_CNRM-CM5_historical_r4i1p1_gr1.5_185001-200512.nc
+    - /g/data/lp01/CMIP5/combined/CNRM-CERFACS/CNRM-CM5/historical/mon/atmos/Amon/r6i1p1/v20110901/tas/tas_Amon_CNRM-CM5_historical_r6i1p1_gr1.5_185001-200512.nc
+    - /g/data/lp01/CMIP5/combined/CNRM-CERFACS/CNRM-CM5/historical/mon/atmos/Amon/r10i1p1/v20110901/tas/tas_Amon_CNRM-CM5_historical_r10i1p1_gr1.5_185001-200512.nc
+  rcp85:
+    - /g/data/lp01/CMIP5/combined/CNRM-CERFACS/CNRM-CM5/rcp85/mon/atmos/Amon/r1i1p1/v20110930/tas/tas_Amon_CNRM-CM5_rcp85_r1i1p1_gr1.5_200601-230012.nc
+    - /g/data/lp01/CMIP5/combined/CNRM-CERFACS/CNRM-CM5/rcp85/mon/atmos/Amon/r2i1p1/v20110915/tas/tas_Amon_CNRM-CM5_rcp85_r2i1p1_gr1.5_200601-210012.nc
+    - /g/data/lp01/CMIP5/combined/CNRM-CERFACS/CNRM-CM5/rcp85/mon/atmos/Amon/r4i1p1/v20110915/tas/tas_Amon_CNRM-CM5_rcp85_r4i1p1_gr1.5_200601-210012.nc
+    - /g/data/lp01/CMIP5/combined/CNRM-CERFACS/CNRM-CM5/rcp85/mon/atmos/Amon/r6i1p1/v20110915/tas/tas_Amon_CNRM-CM5_rcp85_r6i1p1_gr1.5_200601-210012.nc
+    - /g/data/lp01/CMIP5/combined/CNRM-CERFACS/CNRM-CM5/rcp85/mon/atmos/Amon/r10i1p1/v20110915/tas/tas_Amon_CNRM-CM5_rcp85_r10i1p1_gr1.5_200601-210012.nc
+
