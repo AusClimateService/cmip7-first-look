@@ -52,6 +52,7 @@ def temporal_aggregation(infiles, project):
         run = get_run(run_file_group[0], project)
         ds = xr.open_mfdataset(run_file_group, combine="nested", concat_dim="time")
         ds = ds.drop_duplicates(dim="time")
+        ds = ds.sel(time=slice('1850-01-01', '2100-12-31'))
         ds['pr'] = ds['pr'] * 86400
         ds['pr'] = ds['pr'] * ds.time.dt.days_in_month
         ds['pr'].attrs['units'] = 'mm'
@@ -73,6 +74,7 @@ def calc_annual_gmst(infiles, project):
         run = get_run(run_file_group[0], project)
         ds = xr.open_mfdataset(run_file_group, combine="nested", concat_dim="time")
         ds = ds.drop_duplicates(dim="time")
+        ds = ds.sel(time=slice('1850-01-01', '2100-12-31'))
     
         spatial_weights = np.cos(np.deg2rad(ds['lat']))
         gmst = ds['tas'].weighted(spatial_weights).mean(dim=('lat', 'lon'), keep_attrs=True)
