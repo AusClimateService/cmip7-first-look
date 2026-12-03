@@ -1,0 +1,11 @@
+pr:
+  historical:
+    - /g/data/lp01/CMIP5/combined/BCC/bcc-csm1-1-m/historical/mon/atmos/Amon/r1i1p1/v20120709/pr/pr_Amon_bcc-csm1-1-m_historical_r1i1p1_gr1.5_185001-201212.nc
+  rcp85:
+    - /g/data/lp01/CMIP5/combined/BCC/bcc-csm1-1-m/rcp85/mon/atmos/Amon/r1i1p1/v20130405/pr/pr_Amon_bcc-csm1-1-m_rcp85_r1i1p1_gr1.5_200601-210012.nc
+tas:
+  historical:
+    - /g/data/lp01/CMIP5/combined/BCC/bcc-csm1-1-m/historical/mon/atmos/Amon/r1i1p1/v20120709/tas/tas_Amon_bcc-csm1-1-m_historical_r1i1p1_gr1.5_185001-201212.nc
+  rcp85:
+    - /g/data/lp01/CMIP5/combined/BCC/bcc-csm1-1-m/rcp85/mon/atmos/Amon/r1i1p1/v20130405/tas/tas_Amon_bcc-csm1-1-m_rcp85_r1i1p1_gr1.5_200601-210012.nc
+

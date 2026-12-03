@@ -1,0 +1,15 @@
+pr:
+  historical:
+    - /g/data/lp01/CMIP5/combined/LASG-IAP/FGOALS-s2/historical/mon/atmos/Amon/r2i1p1/v20161204/pr/pr_Amon_FGOALS-s2_historical_r2i1p1_gr1.5_185001-200512.nc
+    - /g/data/lp01/CMIP5/combined/LASG-IAP/FGOALS-s2/historical/mon/atmos/Amon/r3i1p1/v20161204/pr/pr_Amon_FGOALS-s2_historical_r3i1p1_gr1.5_185001-200512.nc
+  rcp85:
+    - /g/data/lp01/CMIP5/combined/LASG-IAP/FGOALS-s2/rcp85/mon/atmos/Amon/r2i1p1/v20161204/pr/pr_Amon_FGOALS-s2_rcp85_r2i1p1_gr1.5_200601-210012.nc
+    - /g/data/lp01/CMIP5/combined/LASG-IAP/FGOALS-s2/rcp85/mon/atmos/Amon/r3i1p1/v20161204/pr/pr_Amon_FGOALS-s2_rcp85_r3i1p1_gr1.5_200601-210012.nc
+tas:
+  historical:
+    - /g/data/lp01/CMIP5/combined/LASG-IAP/FGOALS-s2/historical/mon/atmos/Amon/r2i1p1/v20161204/tas/tas_Amon_FGOALS-s2_historical_r2i1p1_gr1.5_185001-200512.nc
+    - /g/data/lp01/CMIP5/combined/LASG-IAP/FGOALS-s2/historical/mon/atmos/Amon/r3i1p1/v20161204/tas/tas_Amon_FGOALS-s2_historical_r3i1p1_gr1.5_185001-200512.nc
+  rcp85:
+    - /g/data/lp01/CMIP5/combined/LASG-IAP/FGOALS-s2/rcp85/mon/atmos/Amon/r2i1p1/v20161204/tas/tas_Amon_FGOALS-s2_rcp85_r2i1p1_gr1.5_200601-210012.nc
+    - /g/data/lp01/CMIP5/combined/LASG-IAP/FGOALS-s2/rcp85/mon/atmos/Amon/r3i1p1/v20161204/tas/tas_Amon_FGOALS-s2_rcp85_r3i1p1_gr1.5_200601-210012.nc
+

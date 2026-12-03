@@ -1,0 +1,3 @@
+- CMIP6, AWI-CM-1-1-MR fails with an error
+- CMIP5, CNRM-CM5 fails with an error
+- CMIP5, IPSl-CM5A-LR fails with error

@@ -1,0 +1,11 @@
+pr:
+  historical:
+    - /g/data/lp01/CMIP6/ScenarioMIP/AWI/AWI-CM-1-1-MR/ssp585/r1i1p1f1/Amon/tas/gr1.5/v20190529/tas_Amon_AWI-CM-1-1-MR_ssp585_r1i1p1f1_gr1.5_201501-210012.nc
+  ssp585:
+    - /g/data/lp01/CMIP6/ScenarioMIP/AWI/AWI-CM-1-1-MR/ssp585/r1i1p1f1/Amon/pr/gr1.5/v20190529/pr_Amon_AWI-CM-1-1-MR_ssp585_r1i1p1f1_gr1.5_201501-210012.nc
+tas:
+  historical:
+    - /g/data/lp01/CMIP6/CMIP/AWI/AWI-CM-1-1-MR/historical/r1i1p1f1/Amon/tas/gr1.5/v20200720/tas_Amon_AWI-CM-1-1-MR_historical_r1i1p1f1_gr1.5_185001-201412.nc 
+  ssp585:
+    - /g/data/lp01/CMIP6/ScenarioMIP/AWI/AWI-CM-1-1-MR/ssp585/r1i1p1f1/Amon/tas/gr1.5/v20190529/tas_Amon_AWI-CM-1-1-MR_ssp585_r1i1p1f1_gr1.5_201501-210012.nc
+

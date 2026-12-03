@@ -1,0 +1,14 @@
+pr:
+  historical:
+    - /g/data/lp01/CMIP6/CMIP/CAS/CAS-ESM2-0/historical/r1i1p1f1/Amon/pr/gr1.5/v20201227/pr_Amon_CAS-ESM2-0_historical_r1i1p1f1_gr1.5_185001-201412.nc
+  ssp585:
+    - /g/data/lp01/CMIP6/ScenarioMIP/CAS/CAS-ESM2-0/ssp585/r1i1p1f1/Amon/pr/gr1.5/v20201228/pr_Amon_CAS-ESM2-0_ssp585_r1i1p1f1_gr1.5_201501-210012.nc
+#    - /g/data/lp01/CMIP6/ScenarioMIP/CAS/CAS-ESM2-0/ssp585/r3i1p1f1/Amon/pr/gr1.5/v20201228/pr_Amon_CAS-ESM2-0_ssp585_r3i1p1f1_gr1.5_201501-210012.nc
+tas:
+  historical:
+    - /g/data/lp01/CMIP6/CMIP/CAS/CAS-ESM2-0/historical/r1i1p1f1/Amon/tas/gr1.5/v20201227/tas_Amon_CAS-ESM2-0_historical_r1i1p1f1_gr1.5_185001-201412.nc
+  ssp585:
+    - /g/data/lp01/CMIP6/ScenarioMIP/CAS/CAS-ESM2-0/ssp585/r1i1p1f1/Amon/tas/gr1.5/v20201228/tas_Amon_CAS-ESM2-0_ssp585_r1i1p1f1_gr1.5_201501-210012.nc
+#    - /g/data/lp01/CMIP6/ScenarioMIP/CAS/CAS-ESM2-0/ssp585/r3i1p1f1/Amon/tas/gr1.5/v20201228/tas_Amon_CAS-ESM2-0_ssp585_r3i1p1f1_gr1.5_201501-210012.nc
+
+
