@@ -1,0 +1,31 @@
+pr:
+  historical:
+    - /g/data/lp01/CMIP5/combined/NCAR/CCSM4/historical/mon/atmos/Amon/r1i1p1/v20160829/pr/pr_Amon_CCSM4_historical_r1i1p1_gr1.5_185001-200512.nc
+    - /g/data/lp01/CMIP5/combined/NCAR/CCSM4/historical/mon/atmos/Amon/r2i1p1/v20160829/pr/pr_Amon_CCSM4_historical_r2i1p1_gr1.5_185001-200512.nc
+    - /g/data/lp01/CMIP5/combined/NCAR/CCSM4/historical/mon/atmos/Amon/r3i1p1/v20160829/pr/pr_Amon_CCSM4_historical_r3i1p1_gr1.5_185001-200512.nc
+    - /g/data/lp01/CMIP5/combined/NCAR/CCSM4/historical/mon/atmos/Amon/r4i1p1/v20160829/pr/pr_Amon_CCSM4_historical_r4i1p1_gr1.5_185001-200512.nc
+    - /g/data/lp01/CMIP5/combined/NCAR/CCSM4/historical/mon/atmos/Amon/r5i1p1/v20160829/pr/pr_Amon_CCSM4_historical_r5i1p1_gr1.5_185001-200512.nc
+    - /g/data/lp01/CMIP5/combined/NCAR/CCSM4/historical/mon/atmos/Amon/r6i1p1/v20160829/pr/pr_Amon_CCSM4_historical_r6i1p1_gr1.5_185001-200512.nc
+  rcp85:
+    - /g/data/lp01/CMIP5/combined/NCAR/CCSM4/rcp85/mon/atmos/Amon/r1i1p1/v20160829/pr/pr_Amon_CCSM4_rcp85_r1i1p1_gr1.5_200601-230012.nc
+    - /g/data/lp01/CMIP5/combined/NCAR/CCSM4/rcp85/mon/atmos/Amon/r2i1p1/v20160829/pr/pr_Amon_CCSM4_rcp85_r2i1p1_gr1.5_200601-210012.nc
+    - /g/data/lp01/CMIP5/combined/NCAR/CCSM4/rcp85/mon/atmos/Amon/r3i1p1/v20160829/pr/pr_Amon_CCSM4_rcp85_r3i1p1_gr1.5_200601-210012.nc
+    - /g/data/lp01/CMIP5/combined/NCAR/CCSM4/rcp85/mon/atmos/Amon/r4i1p1/v20160829/pr/pr_Amon_CCSM4_rcp85_r4i1p1_gr1.5_200601-210012.nc
+    - /g/data/lp01/CMIP5/combined/NCAR/CCSM4/rcp85/mon/atmos/Amon/r5i1p1/v20160829/pr/pr_Amon_CCSM4_rcp85_r5i1p1_gr1.5_200601-210012.nc
+    - /g/data/lp01/CMIP5/combined/NCAR/CCSM4/rcp85/mon/atmos/Amon/r6i1p1/v20160829/pr/pr_Amon_CCSM4_rcp85_r6i1p1_gr1.5_200601-210012.nc
+tas:
+  historical:
+    - /g/data/lp01/CMIP5/combined/NCAR/CCSM4/historical/mon/atmos/Amon/r1i1p1/v20160829/tas/tas_Amon_CCSM4_historical_r1i1p1_gr1.5_185001-200512.nc
+    - /g/data/lp01/CMIP5/combined/NCAR/CCSM4/historical/mon/atmos/Amon/r2i1p1/v20160829/tas/tas_Amon_CCSM4_historical_r2i1p1_gr1.5_185001-200512.nc
+    - /g/data/lp01/CMIP5/combined/NCAR/CCSM4/historical/mon/atmos/Amon/r3i1p1/v20160829/tas/tas_Amon_CCSM4_historical_r3i1p1_gr1.5_185001-200512.nc
+    - /g/data/lp01/CMIP5/combined/NCAR/CCSM4/historical/mon/atmos/Amon/r4i1p1/v20160829/tas/tas_Amon_CCSM4_historical_r4i1p1_gr1.5_185001-200512.nc
+    - /g/data/lp01/CMIP5/combined/NCAR/CCSM4/historical/mon/atmos/Amon/r5i1p1/v20160829/tas/tas_Amon_CCSM4_historical_r5i1p1_gr1.5_185001-200512.nc
+    - /g/data/lp01/CMIP5/combined/NCAR/CCSM4/historical/mon/atmos/Amon/r6i1p1/v20160829/tas/tas_Amon_CCSM4_historical_r6i1p1_gr1.5_185001-200512.nc
+  rcp85:
+    - /g/data/lp01/CMIP5/combined/NCAR/CCSM4/rcp85/mon/atmos/Amon/r1i1p1/v20160829/tas/tas_Amon_CCSM4_rcp85_r1i1p1_gr1.5_200601-230012.nc
+    - /g/data/lp01/CMIP5/combined/NCAR/CCSM4/rcp85/mon/atmos/Amon/r2i1p1/v20160829/tas/tas_Amon_CCSM4_rcp85_r2i1p1_gr1.5_200501-210012.nc
+    - /g/data/lp01/CMIP5/combined/NCAR/CCSM4/rcp85/mon/atmos/Amon/r3i1p1/v20160829/tas/tas_Amon_CCSM4_rcp85_r3i1p1_gr1.5_200501-210012.nc
+    - /g/data/lp01/CMIP5/combined/NCAR/CCSM4/rcp85/mon/atmos/Amon/r4i1p1/v20160829/tas/tas_Amon_CCSM4_rcp85_r4i1p1_gr1.5_200501-210012.nc
+    - /g/data/lp01/CMIP5/combined/NCAR/CCSM4/rcp85/mon/atmos/Amon/r5i1p1/v20160829/tas/tas_Amon_CCSM4_rcp85_r5i1p1_gr1.5_200501-210012.nc
+    - /g/data/lp01/CMIP5/combined/NCAR/CCSM4/rcp85/mon/atmos/Amon/r6i1p1/v20160829/tas/tas_Amon_CCSM4_rcp85_r6i1p1_gr1.5_200501-210012.nc
+
