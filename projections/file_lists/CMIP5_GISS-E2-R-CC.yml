@@ -1,0 +1,11 @@
+pr:
+  historical:
+    - /g/data/lp01/CMIP5/combined/NASA-GISS/GISS-E2-R-CC/historical/mon/atmos/Amon/r1i1p1/v20160502/pr/pr_Amon_GISS-E2-R-CC_historical_r1i1p1_gr1.5_185001-201012.nc 
+  rcp85:
+    - /g/data/lp01/CMIP5/combined/NASA-GISS/GISS-E2-R-CC/rcp85/mon/atmos/Amon/r1i1p1/v20160512/pr/pr_Amon_GISS-E2-R-CC_rcp85_r1i1p1_gr1.5_200601-210012.nc 
+tas:
+  historical:
+    - /g/data/lp01/CMIP5/combined/NASA-GISS/GISS-E2-R-CC/historical/mon/atmos/Amon/r1i1p1/v20160502/tas/tas_Amon_GISS-E2-R-CC_historical_r1i1p1_gr1.5_185001-201012.nc
+  rcp85:
+    - /g/data/lp01/CMIP5/combined/NASA-GISS/GISS-E2-R-CC/rcp85/mon/atmos/Amon/r1i1p1/v20160512/tas/tas_Amon_GISS-E2-R-CC_rcp85_r1i1p1_gr1.5_200601-210012.nc
+
