@@ -168,7 +168,7 @@ def get_details(file_list):
     else:
         project_to_experiment = {
             'CMIP7': 'scen7-h',
-            'CMIP6': 'ssp585',
+            'CMIP6': 'ssp370',
             'CMIP5': 'rcp85',
         }
         experiment = project_to_experiment[project]
