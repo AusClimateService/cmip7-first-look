@@ -1,0 +1,18 @@
+pr:
+  historical:
+    - /g/data/lp01/CMIP6/CMIP/CCCma/CanESM5-CanOE/historical/r1i1p2f1/Amon/pr/gr1.5/v20190429/pr_Amon_CanESM5-CanOE_historical_r1i1p2f1_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/CCCma/CanESM5-CanOE/historical/r2i1p2f1/Amon/pr/gr1.5/v20190429/pr_Amon_CanESM5-CanOE_historical_r2i1p2f1_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/CCCma/CanESM5-CanOE/historical/r3i1p2f1/Amon/pr/gr1.5/v20190429/pr_Amon_CanESM5-CanOE_historical_r3i1p2f1_gr1.5_185001-201412.nc
+  ssp370:
+    - /g/data/lp01/CMIP6/ScenarioMIP/CCCma/CanESM5-CanOE/ssp370/r1i1p2f1/Amon/pr/gr1.5/v20190429/pr_Amon_CanESM5-CanOE_ssp370_r1i1p2f1_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/CCCma/CanESM5-CanOE/ssp370/r2i1p2f1/Amon/pr/gr1.5/v20190429/pr_Amon_CanESM5-CanOE_ssp370_r2i1p2f1_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/CCCma/CanESM5-CanOE/ssp370/r3i1p2f1/Amon/pr/gr1.5/v20190429/pr_Amon_CanESM5-CanOE_ssp370_r3i1p2f1_gr1.5_201501-210012.nc
+tas:
+  historical:
+    - /g/data/lp01/CMIP6/CMIP/CCCma/CanESM5-CanOE/historical/r1i1p2f1/Amon/tas/gr1.5/v20190429/tas_Amon_CanESM5-CanOE_historical_r1i1p2f1_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/CCCma/CanESM5-CanOE/historical/r2i1p2f1/Amon/tas/gr1.5/v20190429/tas_Amon_CanESM5-CanOE_historical_r2i1p2f1_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/CCCma/CanESM5-CanOE/historical/r3i1p2f1/Amon/tas/gr1.5/v20190429/tas_Amon_CanESM5-CanOE_historical_r3i1p2f1_gr1.5_185001-201412.nc
+  ssp370:
+    - /g/data/lp01/CMIP6/ScenarioMIP/CCCma/CanESM5-CanOE/ssp370/r1i1p2f1/Amon/tas/gr1.5/v20190429/tas_Amon_CanESM5-CanOE_ssp370_r1i1p2f1_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/CCCma/CanESM5-CanOE/ssp370/r2i1p2f1/Amon/tas/gr1.5/v20190429/tas_Amon_CanESM5-CanOE_ssp370_r2i1p2f1_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/CCCma/CanESM5-CanOE/ssp370/r3i1p2f1/Amon/tas/gr1.5/v20190429/tas_Amon_CanESM5-CanOE_ssp370_r3i1p2f1_gr1.5_201501-210012.nc
