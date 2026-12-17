@@ -1,0 +1,19 @@
+pr:
+  historical:
+    - /g/data/lp01/CMIP6/CMIP/EC-Earth-Consortium/EC-Earth3-Veg-LR/historical/r1i1p1f1/Amon/pr/gr1.5/v20200217/pr_Amon_EC-Earth3-Veg-LR_historical_r1i1p1f1_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/EC-Earth-Consortium/EC-Earth3-Veg-LR/historical/r2i1p1f1/Amon/pr/gr1.5/v20200217/pr_Amon_EC-Earth3-Veg-LR_historical_r2i1p1f1_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/EC-Earth-Consortium/EC-Earth3-Veg-LR/historical/r3i1p1f1/Amon/pr/gr1.5/v20200217/pr_Amon_EC-Earth3-Veg-LR_historical_r3i1p1f1_gr1.5_185001-201412.nc
+  ssp370:
+    - /g/data/lp01/CMIP6/ScenarioMIP/EC-Earth-Consortium/EC-Earth3-Veg-LR/ssp370/r1i1p1f1/Amon/pr/gr1.5/v20201123/pr_Amon_EC-Earth3-Veg-LR_ssp370_r1i1p1f1_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/EC-Earth-Consortium/EC-Earth3-Veg-LR/ssp370/r2i1p1f1/Amon/pr/gr1.5/v20201123/pr_Amon_EC-Earth3-Veg-LR_ssp370_r2i1p1f1_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/EC-Earth-Consortium/EC-Earth3-Veg-LR/ssp370/r3i1p1f1/Amon/pr/gr1.5/v20201123/pr_Amon_EC-Earth3-Veg-LR_ssp370_r3i1p1f1_gr1.5_201501-210012.nc
+tas:
+  historical:
+    - /g/data/lp01/CMIP6/CMIP/EC-Earth-Consortium/EC-Earth3-Veg-LR/historical/r1i1p1f1/Amon/tas/gr1.5/v20200217/tas_Amon_EC-Earth3-Veg-LR_historical_r1i1p1f1_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/EC-Earth-Consortium/EC-Earth3-Veg-LR/historical/r2i1p1f1/Amon/tas/gr1.5/v20200217/tas_Amon_EC-Earth3-Veg-LR_historical_r2i1p1f1_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/EC-Earth-Consortium/EC-Earth3-Veg-LR/historical/r3i1p1f1/Amon/tas/gr1.5/v20200217/tas_Amon_EC-Earth3-Veg-LR_historical_r3i1p1f1_gr1.5_185001-201412.nc
+  ssp370:
+    - /g/data/lp01/CMIP6/ScenarioMIP/EC-Earth-Consortium/EC-Earth3-Veg-LR/ssp370/r1i1p1f1/Amon/tas/gr1.5/v20201123/tas_Amon_EC-Earth3-Veg-LR_ssp370_r1i1p1f1_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/EC-Earth-Consortium/EC-Earth3-Veg-LR/ssp370/r2i1p1f1/Amon/tas/gr1.5/v20201123/tas_Amon_EC-Earth3-Veg-LR_ssp370_r2i1p1f1_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/EC-Earth-Consortium/EC-Earth3-Veg-LR/ssp370/r3i1p1f1/Amon/tas/gr1.5/v20201123/tas_Amon_EC-Earth3-Veg-LR_ssp370_r3i1p1f1_gr1.5_201501-210012.nc
+

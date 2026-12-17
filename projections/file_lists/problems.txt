@@ -3,3 +3,7 @@
 - CMIP5, IPSl-CM5A-LR fails with error
 - CMIP5, HadGEM2-CC fails with an error
 - CMIP5, HadCM2-ES fails with an error
+- CMIP5, MPI-ESM-LR fails with an error
+- CMIP6, CESM2-WACCM fails with an error
+- CMIP6, EC-Earth3 fails with an error (non-convergence)
+- CMIP6, EC-Earth3-Veg fails with an error (time axis)
