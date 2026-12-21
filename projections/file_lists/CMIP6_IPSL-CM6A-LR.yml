@@ -1,0 +1,52 @@
+pr:
+  historical:
+    - /g/data/lp01/CMIP6/CMIP/IPSL/IPSL-CM6A-LR/historical/r1i1p1f1/Amon/pr/gr1.5/v20180803/pr_Amon_IPSL-CM6A-LR_historical_r1i1p1f1_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/IPSL/IPSL-CM6A-LR/historical/r2i1p1f1/Amon/pr/gr1.5/v20180803/pr_Amon_IPSL-CM6A-LR_historical_r2i1p1f1_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/IPSL/IPSL-CM6A-LR/historical/r3i1p1f1/Amon/pr/gr1.5/v20180803/pr_Amon_IPSL-CM6A-LR_historical_r3i1p1f1_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/IPSL/IPSL-CM6A-LR/historical/r4i1p1f1/Amon/pr/gr1.5/v20180803/pr_Amon_IPSL-CM6A-LR_historical_r4i1p1f1_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/IPSL/IPSL-CM6A-LR/historical/r5i1p1f1/Amon/pr/gr1.5/v20180803/pr_Amon_IPSL-CM6A-LR_historical_r5i1p1f1_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/IPSL/IPSL-CM6A-LR/historical/r6i1p1f1/Amon/pr/gr1.5/v20180803/pr_Amon_IPSL-CM6A-LR_historical_r6i1p1f1_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/IPSL/IPSL-CM6A-LR/historical/r7i1p1f1/Amon/pr/gr1.5/v20180803/pr_Amon_IPSL-CM6A-LR_historical_r7i1p1f1_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/IPSL/IPSL-CM6A-LR/historical/r8i1p1f1/Amon/pr/gr1.5/v20180803/pr_Amon_IPSL-CM6A-LR_historical_r8i1p1f1_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/IPSL/IPSL-CM6A-LR/historical/r9i1p1f1/Amon/pr/gr1.5/v20180803/pr_Amon_IPSL-CM6A-LR_historical_r9i1p1f1_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/IPSL/IPSL-CM6A-LR/historical/r10i1p1f1/Amon/pr/gr1.5/v20180803/pr_Amon_IPSL-CM6A-LR_historical_r10i1p1f1_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/IPSL/IPSL-CM6A-LR/historical/r14i1p1f1/Amon/pr/gr1.5/v20180803/pr_Amon_IPSL-CM6A-LR_historical_r14i1p1f1_gr1.5_185001-201412.nc
+  ssp370:
+    - /g/data/lp01/CMIP6/ScenarioMIP/IPSL/IPSL-CM6A-LR/ssp370/r1i1p1f1/Amon/pr/gr1.5/v20190119/pr_Amon_IPSL-CM6A-LR_ssp370_r1i1p1f1_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/IPSL/IPSL-CM6A-LR/ssp370/r2i1p1f1/Amon/pr/gr1.5/v20190119/pr_Amon_IPSL-CM6A-LR_ssp370_r2i1p1f1_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/IPSL/IPSL-CM6A-LR/ssp370/r3i1p1f1/Amon/pr/gr1.5/v20190119/pr_Amon_IPSL-CM6A-LR_ssp370_r3i1p1f1_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/IPSL/IPSL-CM6A-LR/ssp370/r4i1p1f1/Amon/pr/gr1.5/v20190119/pr_Amon_IPSL-CM6A-LR_ssp370_r4i1p1f1_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/IPSL/IPSL-CM6A-LR/ssp370/r5i1p1f1/Amon/pr/gr1.5/v20190119/pr_Amon_IPSL-CM6A-LR_ssp370_r5i1p1f1_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/IPSL/IPSL-CM6A-LR/ssp370/r6i1p1f1/Amon/pr/gr1.5/v20190119/pr_Amon_IPSL-CM6A-LR_ssp370_r6i1p1f1_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/IPSL/IPSL-CM6A-LR/ssp370/r7i1p1f1/Amon/pr/gr1.5/v20190119/pr_Amon_IPSL-CM6A-LR_ssp370_r7i1p1f1_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/IPSL/IPSL-CM6A-LR/ssp370/r8i1p1f1/Amon/pr/gr1.5/v20190119/pr_Amon_IPSL-CM6A-LR_ssp370_r8i1p1f1_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/IPSL/IPSL-CM6A-LR/ssp370/r9i1p1f1/Amon/pr/gr1.5/v20190119/pr_Amon_IPSL-CM6A-LR_ssp370_r9i1p1f1_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/IPSL/IPSL-CM6A-LR/ssp370/r10i1p1f1/Amon/pr/gr1.5/v20190119/pr_Amon_IPSL-CM6A-LR_ssp370_r10i1p1f1_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/IPSL/IPSL-CM6A-LR/ssp370/r14i1p1f1/Amon/pr/gr1.5/v20191122/pr_Amon_IPSL-CM6A-LR_ssp370_r14i1p1f1_gr1.5_201501-210012.nc
+tas:
+  historical:
+    - /g/data/lp01/CMIP6/CMIP/IPSL/IPSL-CM6A-LR/historical/r1i1p1f1/Amon/tas/gr1.5/v20180803/tas_Amon_IPSL-CM6A-LR_historical_r1i1p1f1_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/IPSL/IPSL-CM6A-LR/historical/r2i1p1f1/Amon/tas/gr1.5/v20180803/tas_Amon_IPSL-CM6A-LR_historical_r2i1p1f1_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/IPSL/IPSL-CM6A-LR/historical/r3i1p1f1/Amon/tas/gr1.5/v20180803/tas_Amon_IPSL-CM6A-LR_historical_r3i1p1f1_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/IPSL/IPSL-CM6A-LR/historical/r4i1p1f1/Amon/tas/gr1.5/v20180803/tas_Amon_IPSL-CM6A-LR_historical_r4i1p1f1_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/IPSL/IPSL-CM6A-LR/historical/r5i1p1f1/Amon/tas/gr1.5/v20180803/tas_Amon_IPSL-CM6A-LR_historical_r5i1p1f1_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/IPSL/IPSL-CM6A-LR/historical/r6i1p1f1/Amon/tas/gr1.5/v20180803/tas_Amon_IPSL-CM6A-LR_historical_r6i1p1f1_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/IPSL/IPSL-CM6A-LR/historical/r7i1p1f1/Amon/tas/gr1.5/v20180803/tas_Amon_IPSL-CM6A-LR_historical_r7i1p1f1_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/IPSL/IPSL-CM6A-LR/historical/r8i1p1f1/Amon/tas/gr1.5/v20180803/tas_Amon_IPSL-CM6A-LR_historical_r8i1p1f1_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/IPSL/IPSL-CM6A-LR/historical/r9i1p1f1/Amon/tas/gr1.5/v20180803/tas_Amon_IPSL-CM6A-LR_historical_r9i1p1f1_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/IPSL/IPSL-CM6A-LR/historical/r10i1p1f1/Amon/tas/gr1.5/v20180803/tas_Amon_IPSL-CM6A-LR_historical_r10i1p1f1_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/IPSL/IPSL-CM6A-LR/historical/r14i1p1f1/Amon/tas/gr1.5/v20180803/tas_Amon_IPSL-CM6A-LR_historical_r14i1p1f1_gr1.5_185001-201412.nc
+  ssp370:
+    - /g/data/lp01/CMIP6/ScenarioMIP/IPSL/IPSL-CM6A-LR/ssp370/r1i1p1f1/Amon/tas/gr1.5/v20190119/tas_Amon_IPSL-CM6A-LR_ssp370_r1i1p1f1_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/IPSL/IPSL-CM6A-LR/ssp370/r2i1p1f1/Amon/tas/gr1.5/v20190119/tas_Amon_IPSL-CM6A-LR_ssp370_r2i1p1f1_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/IPSL/IPSL-CM6A-LR/ssp370/r3i1p1f1/Amon/tas/gr1.5/v20190119/tas_Amon_IPSL-CM6A-LR_ssp370_r3i1p1f1_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/IPSL/IPSL-CM6A-LR/ssp370/r4i1p1f1/Amon/tas/gr1.5/v20190119/tas_Amon_IPSL-CM6A-LR_ssp370_r4i1p1f1_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/IPSL/IPSL-CM6A-LR/ssp370/r5i1p1f1/Amon/tas/gr1.5/v20190119/tas_Amon_IPSL-CM6A-LR_ssp370_r5i1p1f1_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/IPSL/IPSL-CM6A-LR/ssp370/r6i1p1f1/Amon/tas/gr1.5/v20190119/tas_Amon_IPSL-CM6A-LR_ssp370_r6i1p1f1_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/IPSL/IPSL-CM6A-LR/ssp370/r7i1p1f1/Amon/tas/gr1.5/v20190119/tas_Amon_IPSL-CM6A-LR_ssp370_r7i1p1f1_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/IPSL/IPSL-CM6A-LR/ssp370/r8i1p1f1/Amon/tas/gr1.5/v20190119/tas_Amon_IPSL-CM6A-LR_ssp370_r8i1p1f1_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/IPSL/IPSL-CM6A-LR/ssp370/r9i1p1f1/Amon/tas/gr1.5/v20190119/tas_Amon_IPSL-CM6A-LR_ssp370_r9i1p1f1_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/IPSL/IPSL-CM6A-LR/ssp370/r10i1p1f1/Amon/tas/gr1.5/v20190119/tas_Amon_IPSL-CM6A-LR_ssp370_r10i1p1f1_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/IPSL/IPSL-CM6A-LR/ssp370/r14i1p1f1/Amon/tas/gr1.5/v20191122/tas_Amon_IPSL-CM6A-LR_ssp370_r14i1p1f1_gr1.5_201501-210012.nc
+
+

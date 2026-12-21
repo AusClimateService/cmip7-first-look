@@ -1,0 +1,11 @@
+pr:
+  historical:
+    - /g/data/lp01/CMIP6/CMIP/INM/INM-CM4-8/historical/r1i1p1f1/Amon/pr/gr1.5/v20190530/pr_Amon_INM-CM4-8_historical_r1i1p1f1_gr1.5_185001-201412.nc
+  ssp370:
+    - /g/data/lp01/CMIP6/ScenarioMIP/INM/INM-CM4-8/ssp370/r1i1p1f1/Amon/pr/gr1.5/v20190603/pr_Amon_INM-CM4-8_ssp370_r1i1p1f1_gr1.5_201501-210012.nc 
+tas:
+  historical:
+    - /g/data/lp01/CMIP6/CMIP/INM/INM-CM4-8/historical/r1i1p1f1/Amon/tas/gr1.5/v20190530/tas_Amon_INM-CM4-8_historical_r1i1p1f1_gr1.5_185001-201412.nc
+  ssp370:
+    - /g/data/lp01/CMIP6/ScenarioMIP/INM/INM-CM4-8/ssp370/r1i1p1f1/Amon/tas/gr1.5/v20190603/tas_Amon_INM-CM4-8_ssp370_r1i1p1f1_gr1.5_201501-210012.nc
+
