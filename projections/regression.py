@@ -10,9 +10,6 @@ import xarray as xr
 import cmdline_provenance as cmdprov
 
 
-cmip7_esm_models = ['EC-Earth3-ESM-1-1',]
-
-
 def annual_aggregation(da):
     """Annual aggregation of monthly data"""
 
@@ -134,7 +131,7 @@ def unpack_files(file_list, var, model, experiment):
     with open(file_list, 'r') as reader:
         file_dict = yaml.load(reader, Loader=yaml.BaseLoader)
 
-    hist_exp = 'esm-hist' if model in cmip7_esm_models else 'historical'
+    hist_exp = 'esm-hist' if 'esm' in experiment else 'historical'
     hist_files = file_dict[var][hist_exp]
     future_files = file_dict[var][experiment]
     file_list_zipped = list(zip(hist_files, future_files))
@@ -158,12 +155,13 @@ def get_run(file_path, project):
     return run 
 
 
-def get_details(file_list):
+def get_details(file_list, esm=False):
     """Get details from the name of the file list file"""
 
     file_list_path = Path(file_list)
     project, model = file_list_path.name.split('.')[0].split('_')
-    if model in cmip7_esm_models:
+    if esm:
+        assert project == 'CMIP7'
         experiment = 'esm-scen7-h'
     else:
         project_to_experiment = {
@@ -179,7 +177,7 @@ def get_details(file_list):
 def main(args):
     """Run the program."""
 
-    project, model, experiment = get_details(args.file_list)
+    project, model, experiment = get_details(args.file_list, esm=args.esm)
 
     pr_files = unpack_files(args.file_list, 'pr', model, experiment)
     da_pr = temporal_aggregation(pr_files, project)
@@ -213,6 +211,12 @@ if __name__ == '__main__':
         "file_list",
         type=str,
         help="file list for a given model (YAML file named CMIP?_<model>.yml)"
+    )
+    parser.add_argument(
+        "--esm",
+        action="store_true",
+        default=False,
+        help="Process ESM models (CMIP7 only)",
     )
     args = parser.parse_args()
     main(args)
