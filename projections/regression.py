@@ -102,6 +102,7 @@ def linear_regression(da_pr, da_pr_ave, annual_gmst):
         pr_vs_gmst_run = da_pr_run.assign_coords(gmst=('year', annual_gmst_run.data)).swap_dims({'year': 'gmst'})
         pr_vs_gmst_list.append(pr_vs_gmst_run)
     pr_vs_gmst = xr.concat(pr_vs_gmst_list, dim="gmst")
+    pr_vs_gmst = pr_vs_gmst.dropna(dim='gmst')
 
     fit = pr_vs_gmst.polyfit(dim='gmst', deg=1)
     slope = fit.polyfit_coefficients.sel(degree=1)
