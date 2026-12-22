@@ -1,17 +1,11 @@
 Errors to fix:
-- CMIP6, AWI-CM-1-1-MR fails with an error
-- CMIP5, CNRM-CM5 fails with an error
-- CMIP5, IPSl-CM5A-LR fails with error
-- CMIP5, HadGEM2-CC fails with an error
-- CMIP5, HadCM2-ES fails with an error
-- CMIP5, MPI-ESM-LR fails with an error
-- CMIP6, CESM2-WACCM fails with an error
+- CMIP5, HadGEM2-CC fails with an error (non-convergence)
+- CMIP5, HadGEM2-ES fails with an error (non-convergence)
+- CMIP6, CESM2-WACCM fails with an error (non-convergence)
 - CMIP6, EC-Earth3 fails with an error (non-convergence)
-- CMIP6, EC-Earth3-Veg fails with an error (time axis)
 - CMIP6, NorESM2-LM fails with an error (non-convergence)
 
 Problems that can be overcome?
-- CMIP6, IITM-ESM only goes to 2098 (not sure if that will be a problem?)
 - CMIP6, MCM-UA-1-0 has ts not tas
 
 

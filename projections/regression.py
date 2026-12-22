@@ -10,6 +10,9 @@ import xarray as xr
 import cmdline_provenance as cmdprov
 
 
+time_coder = xr.coders.CFDatetimeCoder(use_cftime=True)
+
+
 def annual_aggregation(da):
     """Annual aggregation of monthly data"""
 
@@ -47,7 +50,7 @@ def temporal_aggregation(infiles, project):
     da_list = []
     for run_file_group in infiles:
         run = get_run(run_file_group[0], project)
-        ds = xr.open_mfdataset(run_file_group, combine="nested", concat_dim="time")
+        ds = xr.open_mfdataset(run_file_group, combine="nested", concat_dim="time", decode_times=time_coder)
         ds = ds.drop_duplicates(dim="time")
         ds = ds.sel(time=slice('1850-01-01', '2100-12-30'))
         ds['pr'] = ds['pr'] * 86400
@@ -69,7 +72,7 @@ def calc_annual_gmst(infiles, project):
     da_list = []
     for run_file_group in infiles:
         run = get_run(run_file_group[0], project)
-        ds = xr.open_mfdataset(run_file_group, combine="nested", concat_dim="time")
+        ds = xr.open_mfdataset(run_file_group, combine="nested", concat_dim="time", decode_times=time_coder)
         ds = ds.drop_duplicates(dim="time")
         ds = ds.sel(time=slice('1850-01-01', '2100-12-30'))
     
