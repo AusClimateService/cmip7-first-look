@@ -1,0 +1,47 @@
+pr:
+  historical:
+    - /g/data/lp01/CMIP6/CMIP/CSIRO-ARCCSS/ACCESS-CM2/historical/r1i1p1f1/Amon/pr/gr1.5/v20191108/pr_Amon_ACCESS-CM2_historical_r1i1p1f1_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/CSIRO-ARCCSS/ACCESS-CM2/historical/r2i1p1f1/Amon/pr/gr1.5/v20191125/pr_Amon_ACCESS-CM2_historical_r2i1p1f1_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/CSIRO-ARCCSS/ACCESS-CM2/historical/r3i1p1f1/Amon/pr/gr1.5/v20200306/pr_Amon_ACCESS-CM2_historical_r3i1p1f1_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/CSIRO-ARCCSS/ACCESS-CM2/historical/r4i1p1f1/Amon/pr/gr1.5/v20210607/pr_Amon_ACCESS-CM2_historical_r4i1p1f1_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/CSIRO-ARCCSS/ACCESS-CM2/historical/r5i1p1f1/Amon/pr/gr1.5/v20210607/pr_Amon_ACCESS-CM2_historical_r5i1p1f1_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/CSIRO-ARCCSS/ACCESS-CM2/historical/r6i1p1f1/Amon/pr/gr1.5/v20220819/pr_Amon_ACCESS-CM2_historical_r6i1p1f1_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/CSIRO-ARCCSS/ACCESS-CM2/historical/r7i1p1f1/Amon/pr/gr1.5/v20220819/pr_Amon_ACCESS-CM2_historical_r7i1p1f1_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/CSIRO-ARCCSS/ACCESS-CM2/historical/r8i1p1f1/Amon/pr/gr1.5/v20220819/pr_Amon_ACCESS-CM2_historical_r8i1p1f1_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/CSIRO-ARCCSS/ACCESS-CM2/historical/r9i1p1f1/Amon/pr/gr1.5/v20220819/pr_Amon_ACCESS-CM2_historical_r9i1p1f1_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/CSIRO-ARCCSS/ACCESS-CM2/historical/r10i1p1f1/Amon/pr/gr1.5/v20220819/pr_Amon_ACCESS-CM2_historical_r10i1p1f1_gr1.5_185001-201412.nc
+  ssp370:
+    - /g/data/lp01/CMIP6/ScenarioMIP/CSIRO-ARCCSS/ACCESS-CM2/ssp370/r1i1p1f1/Amon/pr/gr1.5/v20191108/pr_Amon_ACCESS-CM2_ssp370_r1i1p1f1_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/CSIRO-ARCCSS/ACCESS-CM2/ssp370/r2i1p1f1/Amon/pr/gr1.5/v20200303/pr_Amon_ACCESS-CM2_ssp370_r2i1p1f1_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/CSIRO-ARCCSS/ACCESS-CM2/ssp370/r3i1p1f1/Amon/pr/gr1.5/v20200428/pr_Amon_ACCESS-CM2_ssp370_r3i1p1f1_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/CSIRO-ARCCSS/ACCESS-CM2/ssp370/r4i1p1f1/Amon/pr/gr1.5/v20210712/pr_Amon_ACCESS-CM2_ssp370_r4i1p1f1_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/CSIRO-ARCCSS/ACCESS-CM2/ssp370/r5i1p1f1/Amon/pr/gr1.5/v20210802/pr_Amon_ACCESS-CM2_ssp370_r5i1p1f1_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/CSIRO-ARCCSS/ACCESS-CM2/ssp370/r6i1p1f1/Amon/pr/gr1.5/v20230506/pr_Amon_ACCESS-CM2_ssp370_r6i1p1f1_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/CSIRO-ARCCSS/ACCESS-CM2/ssp370/r7i1p1f1/Amon/pr/gr1.5/v20231017/pr_Amon_ACCESS-CM2_ssp370_r7i1p1f1_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/CSIRO-ARCCSS/ACCESS-CM2/ssp370/r8i1p1f1/Amon/pr/gr1.5/v20231017/pr_Amon_ACCESS-CM2_ssp370_r8i1p1f1_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/CSIRO-ARCCSS/ACCESS-CM2/ssp370/r9i1p1f1/Amon/pr/gr1.5/v20231017/pr_Amon_ACCESS-CM2_ssp370_r9i1p1f1_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/CSIRO-ARCCSS/ACCESS-CM2/ssp370/r10i1p1f1/Amon/pr/gr1.5/v20231017/pr_Amon_ACCESS-CM2_ssp370_r10i1p1f1_gr1.5_201501-210012.nc
+tas:
+  historical:
+    - /g/data/lp01/CMIP6/CMIP/CSIRO-ARCCSS/ACCESS-CM2/historical/r1i1p1f1/Amon/tas/gr1.5/v20191108/tas_Amon_ACCESS-CM2_historical_r1i1p1f1_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/CSIRO-ARCCSS/ACCESS-CM2/historical/r2i1p1f1/Amon/tas/gr1.5/v20191125/tas_Amon_ACCESS-CM2_historical_r2i1p1f1_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/CSIRO-ARCCSS/ACCESS-CM2/historical/r3i1p1f1/Amon/tas/gr1.5/v20200306/tas_Amon_ACCESS-CM2_historical_r3i1p1f1_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/CSIRO-ARCCSS/ACCESS-CM2/historical/r4i1p1f1/Amon/tas/gr1.5/v20210607/tas_Amon_ACCESS-CM2_historical_r4i1p1f1_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/CSIRO-ARCCSS/ACCESS-CM2/historical/r5i1p1f1/Amon/tas/gr1.5/v20210607/tas_Amon_ACCESS-CM2_historical_r5i1p1f1_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/CSIRO-ARCCSS/ACCESS-CM2/historical/r6i1p1f1/Amon/tas/gr1.5/v20220819/tas_Amon_ACCESS-CM2_historical_r6i1p1f1_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/CSIRO-ARCCSS/ACCESS-CM2/historical/r7i1p1f1/Amon/tas/gr1.5/v20220819/tas_Amon_ACCESS-CM2_historical_r7i1p1f1_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/CSIRO-ARCCSS/ACCESS-CM2/historical/r8i1p1f1/Amon/tas/gr1.5/v20220819/tas_Amon_ACCESS-CM2_historical_r8i1p1f1_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/CSIRO-ARCCSS/ACCESS-CM2/historical/r9i1p1f1/Amon/tas/gr1.5/v20220819/tas_Amon_ACCESS-CM2_historical_r9i1p1f1_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/CSIRO-ARCCSS/ACCESS-CM2/historical/r10i1p1f1/Amon/tas/gr1.5/v20220819/tas_Amon_ACCESS-CM2_historical_r10i1p1f1_gr1.5_185001-201412.nc
+  ssp370:
+    - /g/data/lp01/CMIP6/ScenarioMIP/CSIRO-ARCCSS/ACCESS-CM2/ssp370/r1i1p1f1/Amon/tas/gr1.5/v20191108/tas_Amon_ACCESS-CM2_ssp370_r1i1p1f1_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/CSIRO-ARCCSS/ACCESS-CM2/ssp370/r2i1p1f1/Amon/tas/gr1.5/v20200303/tas_Amon_ACCESS-CM2_ssp370_r2i1p1f1_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/CSIRO-ARCCSS/ACCESS-CM2/ssp370/r3i1p1f1/Amon/tas/gr1.5/v20200428/tas_Amon_ACCESS-CM2_ssp370_r3i1p1f1_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/CSIRO-ARCCSS/ACCESS-CM2/ssp370/r4i1p1f1/Amon/tas/gr1.5/v20210712/tas_Amon_ACCESS-CM2_ssp370_r4i1p1f1_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/CSIRO-ARCCSS/ACCESS-CM2/ssp370/r5i1p1f1/Amon/tas/gr1.5/v20210802/tas_Amon_ACCESS-CM2_ssp370_r5i1p1f1_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/CSIRO-ARCCSS/ACCESS-CM2/ssp370/r6i1p1f1/Amon/tas/gr1.5/v20230506/tas_Amon_ACCESS-CM2_ssp370_r6i1p1f1_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/CSIRO-ARCCSS/ACCESS-CM2/ssp370/r7i1p1f1/Amon/tas/gr1.5/v20231017/tas_Amon_ACCESS-CM2_ssp370_r7i1p1f1_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/CSIRO-ARCCSS/ACCESS-CM2/ssp370/r8i1p1f1/Amon/tas/gr1.5/v20231017/tas_Amon_ACCESS-CM2_ssp370_r8i1p1f1_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/CSIRO-ARCCSS/ACCESS-CM2/ssp370/r9i1p1f1/Amon/tas/gr1.5/v20231017/tas_Amon_ACCESS-CM2_ssp370_r9i1p1f1_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/CSIRO-ARCCSS/ACCESS-CM2/ssp370/r10i1p1f1/Amon/tas/gr1.5/v20231017/tas_Amon_ACCESS-CM2_ssp370_r10i1p1f1_gr1.5_201501-210012.nc
+

@@ -1,0 +1,10 @@
+pr:
+  historical:
+    - /g/data/lp01/CMIP6/CMIP/CNRM-CERFACS/CNRM-CM6-1-HR/historical/r1i1p1f2/Amon/pr/gr1.5/v20191021/pr_Amon_CNRM-CM6-1-HR_historical_r1i1p1f2_gr1.5_185001-201412.nc
+  ssp370:
+    - /g/data/lp01/CMIP6/ScenarioMIP/CNRM-CERFACS/CNRM-CM6-1-HR/ssp370/r1i1p1f2/Amon/tas/gr1.5/v20200127/tas_Amon_CNRM-CM6-1-HR_ssp370_r1i1p1f2_gr1.5_201501-210012.nc
+tas:
+  historical:
+    - /g/data/lp01/CMIP6/CMIP/CNRM-CERFACS/CNRM-CM6-1-HR/historical/r1i1p1f2/Amon/tas/gr1.5/v20191021/tas_Amon_CNRM-CM6-1-HR_historical_r1i1p1f2_gr1.5_185001-201412.nc
+  ssp370:
+    - /g/data/lp01/CMIP6/ScenarioMIP/CNRM-CERFACS/CNRM-CM6-1-HR/ssp370/r1i1p1f2/Amon/pr/gr1.5/v20200127/pr_Amon_CNRM-CM6-1-HR_ssp370_r1i1p1f2_gr1.5_201501-210012.nc

@@ -1,0 +1,11 @@
+pr:
+  historical:
+    - /g/data/lp01/CMIP5/combined/MIROC/MIROC-ESM/historical/mon/atmos/Amon/r1i1p1/v20120710/pr/pr_Amon_MIROC-ESM_historical_r1i1p1_gr1.5_185001-200512.nc
+  rcp85:
+    - /g/data/lp01/CMIP5/combined/MIROC/MIROC-ESM/rcp85/mon/atmos/Amon/r1i1p1/v20120710/pr/pr_Amon_MIROC-ESM_rcp85_r1i1p1_gr1.5_200601-210012.nc
+tas:
+  historical:
+    - /g/data/lp01/CMIP5/combined/MIROC/MIROC-ESM/historical/mon/atmos/Amon/r1i1p1/v20120710/tas/tas_Amon_MIROC-ESM_historical_r1i1p1_gr1.5_185001-200512.nc
+  rcp85:
+    - /g/data/lp01/CMIP5/combined/MIROC/MIROC-ESM/rcp85/mon/atmos/Amon/r1i1p1/v20120710/tas/tas_Amon_MIROC-ESM_rcp85_r1i1p1_gr1.5_200601-210012.nc
+

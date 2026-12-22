@@ -1,0 +1,11 @@
+pr:
+  historical:
+    - /g/data/lp01/CMIP5/combined/NOAA-GFDL/GFDL-CM3/historical/mon/atmos/Amon/r1i1p1/v20120227/pr/pr_Amon_GFDL-CM3_historical_r1i1p1_gr1.5_186001-200512.nc
+  rcp85:
+    - /g/data/lp01/CMIP5/combined/NOAA-GFDL/GFDL-CM3/rcp85/mon/atmos/Amon/r1i1p1/v20120227/pr/pr_Amon_GFDL-CM3_rcp85_r1i1p1_gr1.5_200601-210012.nc 
+tas:
+  historical:
+    - /g/data/lp01/CMIP5/combined/NOAA-GFDL/GFDL-CM3/historical/mon/atmos/Amon/r1i1p1/v20120227/tas/tas_Amon_GFDL-CM3_historical_r1i1p1_gr1.5_186001-200512.nc
+  rcp85:
+    - /g/data/lp01/CMIP5/combined/NOAA-GFDL/GFDL-CM3/rcp85/mon/atmos/Amon/r1i1p1/v20120227/tas/tas_Amon_GFDL-CM3_rcp85_r1i1p1_gr1.5_200601-210012.nc
+

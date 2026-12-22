@@ -1,0 +1,59 @@
+pr:
+  historical:
+    - /g/data/lp01/CMIP6/CMIP/MOHC/UKESM1-0-LL/historical/r1i1p1f2/Amon/pr/gr1.5/v20190406/pr_Amon_UKESM1-0-LL_historical_r1i1p1f2_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/MOHC/UKESM1-0-LL/historical/r2i1p1f2/Amon/pr/gr1.5/v20190502/pr_Amon_UKESM1-0-LL_historical_r2i1p1f2_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/MOHC/UKESM1-0-LL/historical/r3i1p1f2/Amon/pr/gr1.5/v20190502/pr_Amon_UKESM1-0-LL_historical_r3i1p1f2_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/MOHC/UKESM1-0-LL/historical/r4i1p1f2/Amon/pr/gr1.5/v20190502/pr_Amon_UKESM1-0-LL_historical_r4i1p1f2_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/MOHC/UKESM1-0-LL/historical/r8i1p1f2/Amon/pr/gr1.5/v20190502/pr_Amon_UKESM1-0-LL_historical_r8i1p1f2_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/MOHC/UKESM1-0-LL/historical/r9i1p1f2/Amon/pr/gr1.5/v20190603/pr_Amon_UKESM1-0-LL_historical_r9i1p1f2_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/MOHC/UKESM1-0-LL/historical/r10i1p1f2/Amon/pr/gr1.5/v20191213/pr_Amon_UKESM1-0-LL_historical_r10i1p1f2_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/MOHC/UKESM1-0-LL/historical/r11i1p1f2/Amon/pr/gr1.5/v20191209/pr_Amon_UKESM1-0-LL_historical_r11i1p1f2_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/MOHC/UKESM1-0-LL/historical/r12i1p1f2/Amon/pr/gr1.5/v20191210/pr_Amon_UKESM1-0-LL_historical_r12i1p1f2_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/MOHC/UKESM1-0-LL/historical/r16i1p1f2/Amon/pr/gr1.5/v20191209/pr_Amon_UKESM1-0-LL_historical_r16i1p1f2_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/MOHC/UKESM1-0-LL/historical/r17i1p1f2/Amon/pr/gr1.5/v20191115/pr_Amon_UKESM1-0-LL_historical_r17i1p1f2_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/MOHC/UKESM1-0-LL/historical/r18i1p1f2/Amon/pr/gr1.5/v20191119/pr_Amon_UKESM1-0-LL_historical_r18i1p1f2_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/MOHC/UKESM1-0-LL/historical/r19i1p1f2/Amon/pr/gr1.5/v20191119/pr_Amon_UKESM1-0-LL_historical_r19i1p1f2_gr1.5_185001-201412.nc
+  ssp370:
+    - /g/data/lp01/CMIP6/ScenarioMIP/MOHC/UKESM1-1-LL/ssp370/r1i1p1f2/Amon/pr/gr1.5/v20220512/pr_Amon_UKESM1-1-LL_ssp370_r1i1p1f2_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/MOHC/UKESM1-0-LL/ssp370/r2i1p1f2/Amon/pr/gr1.5/v20190510/pr_Amon_UKESM1-0-LL_ssp370_r2i1p1f2_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/MOHC/UKESM1-0-LL/ssp370/r3i1p1f2/Amon/pr/gr1.5/v20190510/pr_Amon_UKESM1-0-LL_ssp370_r3i1p1f2_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/MOHC/UKESM1-0-LL/ssp370/r4i1p1f2/Amon/pr/gr1.5/v20190510/pr_Amon_UKESM1-0-LL_ssp370_r4i1p1f2_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/MOHC/UKESM1-0-LL/ssp370/r8i1p1f2/Amon/pr/gr1.5/v20190510/pr_Amon_UKESM1-0-LL_ssp370_r8i1p1f2_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/MOHC/UKESM1-0-LL/ssp370/r9i1p1f2/Amon/pr/gr1.5/v20200602/pr_Amon_UKESM1-0-LL_ssp370_r9i1p1f2_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/MOHC/UKESM1-0-LL/ssp370/r10i1p1f2/Amon/pr/gr1.5/v20200603/pr_Amon_UKESM1-0-LL_ssp370_r10i1p1f2_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/MOHC/UKESM1-0-LL/ssp370/r11i1p1f2/Amon/pr/gr1.5/v20200603/pr_Amon_UKESM1-0-LL_ssp370_r11i1p1f2_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/MOHC/UKESM1-0-LL/ssp370/r12i1p1f2/Amon/pr/gr1.5/v20200604/pr_Amon_UKESM1-0-LL_ssp370_r12i1p1f2_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/MOHC/UKESM1-0-LL/ssp370/r16i1p1f2/Amon/pr/gr1.5/v20200608/pr_Amon_UKESM1-0-LL_ssp370_r16i1p1f2_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/MOHC/UKESM1-0-LL/ssp370/r17i1p1f2/Amon/pr/gr1.5/v20200605/pr_Amon_UKESM1-0-LL_ssp370_r17i1p1f2_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/MOHC/UKESM1-0-LL/ssp370/r18i1p1f2/Amon/pr/gr1.5/v20200605/pr_Amon_UKESM1-0-LL_ssp370_r18i1p1f2_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/MOHC/UKESM1-0-LL/ssp370/r19i1p1f2/Amon/pr/gr1.5/v20200605/pr_Amon_UKESM1-0-LL_ssp370_r19i1p1f2_gr1.5_201501-210012.nc
+tas:
+  historical:
+    - /g/data/lp01/CMIP6/CMIP/MOHC/UKESM1-0-LL/historical/r1i1p1f2/Amon/tas/gr1.5/v20190406/tas_Amon_UKESM1-0-LL_historical_r1i1p1f2_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/MOHC/UKESM1-0-LL/historical/r2i1p1f2/Amon/tas/gr1.5/v20190502/tas_Amon_UKESM1-0-LL_historical_r2i1p1f2_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/MOHC/UKESM1-0-LL/historical/r3i1p1f2/Amon/tas/gr1.5/v20190502/tas_Amon_UKESM1-0-LL_historical_r3i1p1f2_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/MOHC/UKESM1-0-LL/historical/r4i1p1f2/Amon/tas/gr1.5/v20190502/tas_Amon_UKESM1-0-LL_historical_r4i1p1f2_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/MOHC/UKESM1-0-LL/historical/r8i1p1f2/Amon/tas/gr1.5/v20190502/tas_Amon_UKESM1-0-LL_historical_r8i1p1f2_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/MOHC/UKESM1-0-LL/historical/r9i1p1f2/Amon/tas/gr1.5/v20190603/tas_Amon_UKESM1-0-LL_historical_r9i1p1f2_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/MOHC/UKESM1-0-LL/historical/r10i1p1f2/Amon/tas/gr1.5/v20191213/tas_Amon_UKESM1-0-LL_historical_r10i1p1f2_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/MOHC/UKESM1-0-LL/historical/r11i1p1f2/Amon/tas/gr1.5/v20191209/tas_Amon_UKESM1-0-LL_historical_r11i1p1f2_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/MOHC/UKESM1-0-LL/historical/r12i1p1f2/Amon/tas/gr1.5/v20191210/tas_Amon_UKESM1-0-LL_historical_r12i1p1f2_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/MOHC/UKESM1-0-LL/historical/r16i1p1f2/Amon/tas/gr1.5/v20191209/tas_Amon_UKESM1-0-LL_historical_r16i1p1f2_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/MOHC/UKESM1-0-LL/historical/r17i1p1f2/Amon/tas/gr1.5/v20191115/tas_Amon_UKESM1-0-LL_historical_r17i1p1f2_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/MOHC/UKESM1-0-LL/historical/r18i1p1f2/Amon/tas/gr1.5/v20191119/tas_Amon_UKESM1-0-LL_historical_r18i1p1f2_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/MOHC/UKESM1-0-LL/historical/r19i1p1f2/Amon/tas/gr1.5/v20191119/tas_Amon_UKESM1-0-LL_historical_r19i1p1f2_gr1.5_185001-201412.nc
+  ssp370:
+    - /g/data/lp01/CMIP6/ScenarioMIP/MOHC/UKESM1-0-LL/ssp370/r1i1p1f2/Amon/tas/gr1.5/v20190510/tas_Amon_UKESM1-0-LL_ssp370_r1i1p1f2_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/MOHC/UKESM1-0-LL/ssp370/r2i1p1f2/Amon/tas/gr1.5/v20190510/tas_Amon_UKESM1-0-LL_ssp370_r2i1p1f2_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/MOHC/UKESM1-0-LL/ssp370/r3i1p1f2/Amon/tas/gr1.5/v20190510/tas_Amon_UKESM1-0-LL_ssp370_r3i1p1f2_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/MOHC/UKESM1-0-LL/ssp370/r4i1p1f2/Amon/tas/gr1.5/v20190510/tas_Amon_UKESM1-0-LL_ssp370_r4i1p1f2_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/MOHC/UKESM1-0-LL/ssp370/r8i1p1f2/Amon/tas/gr1.5/v20190510/tas_Amon_UKESM1-0-LL_ssp370_r8i1p1f2_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/MOHC/UKESM1-0-LL/ssp370/r9i1p1f2/Amon/tas/gr1.5/v20200602/tas_Amon_UKESM1-0-LL_ssp370_r9i1p1f2_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/MOHC/UKESM1-0-LL/ssp370/r10i1p1f2/Amon/tas/gr1.5/v20200603/tas_Amon_UKESM1-0-LL_ssp370_r10i1p1f2_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/MOHC/UKESM1-0-LL/ssp370/r11i1p1f2/Amon/tas/gr1.5/v20200603/tas_Amon_UKESM1-0-LL_ssp370_r11i1p1f2_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/MOHC/UKESM1-0-LL/ssp370/r12i1p1f2/Amon/tas/gr1.5/v20200604/tas_Amon_UKESM1-0-LL_ssp370_r12i1p1f2_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/MOHC/UKESM1-0-LL/ssp370/r16i1p1f2/Amon/tas/gr1.5/v20200608/tas_Amon_UKESM1-0-LL_ssp370_r16i1p1f2_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/MOHC/UKESM1-0-LL/ssp370/r17i1p1f2/Amon/tas/gr1.5/v20200605/tas_Amon_UKESM1-0-LL_ssp370_r17i1p1f2_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/MOHC/UKESM1-0-LL/ssp370/r18i1p1f2/Amon/tas/gr1.5/v20200605/tas_Amon_UKESM1-0-LL_ssp370_r18i1p1f2_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/MOHC/UKESM1-0-LL/ssp370/r19i1p1f2/Amon/tas/gr1.5/v20200605/tas_Amon_UKESM1-0-LL_ssp370_r19i1p1f2_gr1.5_201501-210012.nc
+

@@ -1,0 +1,20 @@
+pr:
+  historical:
+    - /g/data/lp01/CMIP6/CMIP/NIMS-KMA/KACE-1-0-G/historical/r1i1p1f1/Amon/pr/gr1.5/v20190910/pr_Amon_KACE-1-0-G_historical_r1i1p1f1_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/NIMS-KMA/KACE-1-0-G/historical/r2i1p1f1/Amon/pr/gr1.5/v20190920/pr_Amon_KACE-1-0-G_historical_r2i1p1f1_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/NIMS-KMA/KACE-1-0-G/historical/r3i1p1f1/Amon/pr/gr1.5/v20190919/pr_Amon_KACE-1-0-G_historical_r3i1p1f1_gr1.5_185001-201412.nc
+  ssp370:
+    - /g/data/lp01/CMIP6/ScenarioMIP/NIMS-KMA/KACE-1-0-G/ssp370/r1i1p1f1/Amon/pr/gr1.5/v20191125/pr_Amon_KACE-1-0-G_ssp370_r1i1p1f1_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/NIMS-KMA/KACE-1-0-G/ssp370/r2i1p1f1/Amon/pr/gr1.5/v20191128/pr_Amon_KACE-1-0-G_ssp370_r2i1p1f1_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/NIMS-KMA/KACE-1-0-G/ssp370/r3i1p1f1/Amon/pr/gr1.5/v20191128/pr_Amon_KACE-1-0-G_ssp370_r3i1p1f1_gr1.5_201501-210012.nc
+tas:
+  historical:
+    - /g/data/lp01/CMIP6/CMIP/NIMS-KMA/KACE-1-0-G/historical/r1i1p1f1/Amon/tas/gr1.5/v20191028/tas_Amon_KACE-1-0-G_historical_r1i1p1f1_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/NIMS-KMA/KACE-1-0-G/historical/r2i1p1f1/Amon/tas/gr1.5/v20191028/tas_Amon_KACE-1-0-G_historical_r2i1p1f1_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/NIMS-KMA/KACE-1-0-G/historical/r3i1p1f1/Amon/tas/gr1.5/v20191113/tas_Amon_KACE-1-0-G_historical_r3i1p1f1_gr1.5_185001-201412.nc
+  ssp370:
+    - /g/data/lp01/CMIP6/ScenarioMIP/NIMS-KMA/KACE-1-0-G/ssp370/r1i1p1f1/Amon/tas/gr1.5/v20191217/tas_Amon_KACE-1-0-G_ssp370_r1i1p1f1_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/NIMS-KMA/KACE-1-0-G/ssp370/r2i1p1f1/Amon/tas/gr1.5/v20191217/tas_Amon_KACE-1-0-G_ssp370_r2i1p1f1_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/NIMS-KMA/KACE-1-0-G/ssp370/r3i1p1f1/Amon/tas/gr1.5/v20191217/tas_Amon_KACE-1-0-G_ssp370_r3i1p1f1_gr1.5_201501-210012.nc
+
+

@@ -1,0 +1,20 @@
+pr:
+  historical:
+    - /g/data/lp01/CMIP5/combined/MOHC/HadGEM2-CC/historical/mon/atmos/Amon/r1i1p1/v20110927/pr/pr_Amon_HadGEM2-CC_historical_r1i1p1_gr1.5_186001-200412.nc
+    - /g/data/lp01/CMIP5/combined/MOHC/HadGEM2-CC/historical/mon/atmos/Amon/r2i1p1/v20111129/pr/pr_Amon_HadGEM2-CC_historical_r2i1p1_gr1.5_196001-200512.nc
+    - /g/data/lp01/CMIP5/combined/MOHC/HadGEM2-CC/historical/mon/atmos/Amon/r3i1p1/v20111208/pr/pr_Amon_HadGEM2-CC_historical_r3i1p1_gr1.5_196001-200512.nc
+  rcp85:
+    - /g/data/lp01/CMIP5/combined/MOHC/HadGEM2-CC/rcp85/mon/atmos/Amon/r1i1p1/v20120531/pr/pr_Amon_HadGEM2-CC_rcp85_r1i1p1_gr1.5_200601-210012.nc
+    - /g/data/lp01/CMIP5/combined/MOHC/HadGEM2-CC/rcp85/mon/atmos/Amon/r2i1p1/v20111215/pr/pr_Amon_HadGEM2-CC_rcp85_r2i1p1_gr1.5_200601-209912.nc
+    - /g/data/lp01/CMIP5/combined/MOHC/HadGEM2-CC/rcp85/mon/atmos/Amon/r3i1p1/v20120105/pr/pr_Amon_HadGEM2-CC_rcp85_r3i1p1_gr1.5_200601-209912.nc
+tas:
+  historical:
+    - /g/data/lp01/CMIP5/combined/MOHC/HadGEM2-CC/historical/mon/atmos/Amon/r1i1p1/v20110927/tas/tas_Amon_HadGEM2-CC_historical_r1i1p1_gr1.5_186001-200412.nc
+    - /g/data/lp01/CMIP5/combined/MOHC/HadGEM2-CC/historical/mon/atmos/Amon/r2i1p1/v20111129/tas/tas_Amon_HadGEM2-CC_historical_r2i1p1_gr1.5_196001-200512.nc
+    - /g/data/lp01/CMIP5/combined/MOHC/HadGEM2-CC/historical/mon/atmos/Amon/r3i1p1/v20111208/tas/tas_Amon_HadGEM2-CC_historical_r3i1p1_gr1.5_196001-200512.nc
+  rcp85:
+    - /g/data/lp01/CMIP5/combined/MOHC/HadGEM2-CC/rcp85/mon/atmos/Amon/r1i1p1/v20120531/tas/tas_Amon_HadGEM2-CC_rcp85_r1i1p1_gr1.5_200601-210012.nc
+    - /g/data/lp01/CMIP5/combined/MOHC/HadGEM2-CC/rcp85/mon/atmos/Amon/r2i1p1/v20111215/tas/tas_Amon_HadGEM2-CC_rcp85_r2i1p1_gr1.5_200601-209912.nc
+    - /g/data/lp01/CMIP5/combined/MOHC/HadGEM2-CC/rcp85/mon/atmos/Amon/r3i1p1/v20120105/tas/tas_Amon_HadGEM2-CC_rcp85_r3i1p1_gr1.5_200601-209912.nc
+
+

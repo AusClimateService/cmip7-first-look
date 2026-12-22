@@ -1,0 +1,48 @@
+pr:
+  esm-hist:
+    - /g/data/lp01/CMIP7/CMIP/UKNCSP/UKESM1-3-LL/esm-hist/r1i1p1f1/glb/mon/pr/tavg-u-hxy-u/gr1.5/v20260814/pr_tavg-u-hxy-u_mon_glb_gr1.5_UKESM1-3-LL_esm-hist_r1i1p1f1_185001-202112.nc
+    - /g/data/lp01/CMIP7/CMIP/UKNCSP/UKESM1-3-LL/esm-hist/r2i1p1f1/glb/mon/pr/tavg-u-hxy-u/gr1.5/v20261002/pr_tavg-u-hxy-u_mon_glb_gr1.5_UKESM1-3-LL_esm-hist_r2i1p1f1_185001-202112.nc
+    - /g/data/lp01/CMIP7/CMIP/UKNCSP/UKESM1-3-LL/esm-hist/r3i1p1f1/glb/mon/pr/tavg-u-hxy-u/gr1.5/v20261010/pr_tavg-u-hxy-u_mon_glb_gr1.5_UKESM1-3-LL_esm-hist_r3i1p1f1_185001-202112.nc
+    - /g/data/lp01/CMIP7/CMIP/UKNCSP/UKESM1-3-LL/esm-hist/r4i1p1f1/glb/mon/pr/tavg-u-hxy-u/gr1.5/v20260902/pr_tavg-u-hxy-u_mon_glb_gr1.5_UKESM1-3-LL_esm-hist_r4i1p1f1_185001-202112.nc
+    - /g/data/lp01/CMIP7/CMIP/UKNCSP/UKESM1-3-LL/esm-hist/r5i1p1f1/glb/mon/pr/tavg-u-hxy-u/gr1.5/v20260829/pr_tavg-u-hxy-u_mon_glb_gr1.5_UKESM1-3-LL_esm-hist_r5i1p1f1_185001-202112.nc
+    - /g/data/lp01/CMIP7/CMIP/UKNCSP/UKESM1-3-LL/esm-hist/r6i1p1f1/glb/mon/pr/tavg-u-hxy-u/gr1.5/v20260929/pr_tavg-u-hxy-u_mon_glb_gr1.5_UKESM1-3-LL_esm-hist_r6i1p1f1_185001-202112.nc
+  historical:
+    - /g/data/lp01/CMIP7/CMIP/UKNCSP/UKESM1-3-LL/historical/r1i1p1f2/glb/mon/pr/tavg-u-hxy-u/gr1.5/v20261004/pr_tavg-u-hxy-u_mon_glb_gr1.5_UKESM1-3-LL_historical_r1i1p1f2_185001-202112.nc
+    - /g/data/lp01/CMIP7/CMIP/UKNCSP/UKESM1-3-LL/historical/r2i1p1f2/glb/mon/pr/tavg-u-hxy-u/gr1.5/v20261020/pr_tavg-u-hxy-u_mon_glb_gr1.5_UKESM1-3-LL_historical_r2i1p1f2_185001-202112.nc
+    - /g/data/lp01/CMIP7/CMIP/UKNCSP/UKESM1-3-LL/historical/r3i1p1f2/glb/mon/pr/tavg-u-hxy-u/gr1.5/v20261023/pr_tavg-u-hxy-u_mon_glb_gr1.5_UKESM1-3-LL_historical_r3i1p1f2_185001-202112.nc
+  esm-scen7-h:
+    - /g/data/lp01/CMIP7/ScenarioMIP/UKNCSP/UKESM1-3-LL/esm-scen7-h/r1i1p1f1/glb/mon/pr/tavg-u-hxy-u/gr1.5/v20260825/pr_tavg-u-hxy-u_mon_glb_gr1.5_UKESM1-3-LL_esm-scen7-h_r1i1p1f1_202201-210012.nc
+    - /g/data/lp01/CMIP7/ScenarioMIP/UKNCSP/UKESM1-3-LL/esm-scen7-h/r2i1p1f1/glb/mon/pr/tavg-u-hxy-u/gr1.5/v20260910/pr_tavg-u-hxy-u_mon_glb_gr1.5_UKESM1-3-LL_esm-scen7-h_r2i1p1f1_202201-210012.nc
+    - /g/data/lp01/CMIP7/ScenarioMIP/UKNCSP/UKESM1-3-LL/esm-scen7-h/r3i1p1f1/glb/mon/pr/tavg-u-hxy-u/gr1.5/v20260911/pr_tavg-u-hxy-u_mon_glb_gr1.5_UKESM1-3-LL_esm-scen7-h_r3i1p1f1_202201-210012.nc
+    - /g/data/lp01/CMIP7/ScenarioMIP/UKNCSP/UKESM1-3-LL/esm-scen7-h/r4i1p1f1/glb/mon/pr/tavg-u-hxy-u/gr1.5/v20260921/pr_tavg-u-hxy-u_mon_glb_gr1.5_UKESM1-3-LL_esm-scen7-h_r4i1p1f1_202201-210012.nc
+    - /g/data/lp01/CMIP7/ScenarioMIP/UKNCSP/UKESM1-3-LL/esm-scen7-h/r5i1p1f1/glb/mon/pr/tavg-u-hxy-u/gr1.5/v20260828/pr_tavg-u-hxy-u_mon_glb_gr1.5_UKESM1-3-LL_esm-scen7-h_r5i1p1f1_202201-210012.nc
+    - /g/data/lp01/CMIP7/ScenarioMIP/UKNCSP/UKESM1-3-LL/esm-scen7-h/r6i1p1f1/glb/mon/pr/tavg-u-hxy-u/gr1.5/v20260921/pr_tavg-u-hxy-u_mon_glb_gr1.5_UKESM1-3-LL_esm-scen7-h_r6i1p1f1_202201-210012.nc
+  scen7-h:
+    - /g/data/lp01/CMIP7/ScenarioMIP/UKNCSP/UKESM1-3-LL/scen7-h/r1i1p1f1/glb/mon/pr/tavg-u-hxy-u/gr1.5/v20261006/pr_tavg-u-hxy-u_mon_glb_gr1.5_UKESM1-3-LL_scen7-h_r1i1p1f1_202201-210012.nc
+    - /g/data/lp01/CMIP7/ScenarioMIP/UKNCSP/UKESM1-3-LL/scen7-h/r2i1p1f1/glb/mon/pr/tavg-u-hxy-u/gr1.5/v20261020/pr_tavg-u-hxy-u_mon_glb_gr1.5_UKESM1-3-LL_scen7-h_r2i1p1f1_202201-210012.nc
+    - /g/data/lp01/CMIP7/ScenarioMIP/UKNCSP/UKESM1-3-LL/scen7-h/r3i1p1f1/glb/mon/pr/tavg-u-hxy-u/gr1.5/v20261014/pr_tavg-u-hxy-u_mon_glb_gr1.5_UKESM1-3-LL_scen7-h_r3i1p1f1_202201-210012.nc
+tas:
+  esm-hist:
+    - /g/data/lp01/CMIP7/CMIP/UKNCSP/UKESM1-3-LL/esm-hist/r1i1p1f1/glb/mon/tas/tavg-h2m-hxy-u/gr1.5/v20260815/tas_tavg-h2m-hxy-u_mon_glb_gr1.5_UKESM1-3-LL_esm-hist_r1i1p1f1_185001-202112.nc
+    - /g/data/lp01/CMIP7/CMIP/UKNCSP/UKESM1-3-LL/esm-hist/r2i1p1f1/glb/mon/tas/tavg-h2m-hxy-u/gr1.5/v20261003/tas_tavg-h2m-hxy-u_mon_glb_gr1.5_UKESM1-3-LL_esm-hist_r2i1p1f1_185001-202112.nc
+    - /g/data/lp01/CMIP7/CMIP/UKNCSP/UKESM1-3-LL/esm-hist/r3i1p1f1/glb/mon/tas/tavg-h2m-hxy-u/gr1.5/v20261010/tas_tavg-h2m-hxy-u_mon_glb_gr1.5_UKESM1-3-LL_esm-hist_r3i1p1f1_185001-202112.nc
+    - /g/data/lp01/CMIP7/CMIP/UKNCSP/UKESM1-3-LL/esm-hist/r4i1p1f1/glb/mon/tas/tavg-h2m-hxy-u/gr1.5/v20260902/tas_tavg-h2m-hxy-u_mon_glb_gr1.5_UKESM1-3-LL_esm-hist_r4i1p1f1_185001-202112.nc
+    - /g/data/lp01/CMIP7/CMIP/UKNCSP/UKESM1-3-LL/esm-hist/r5i1p1f1/glb/mon/tas/tavg-h2m-hxy-u/gr1.5/v20260829/tas_tavg-h2m-hxy-u_mon_glb_gr1.5_UKESM1-3-LL_esm-hist_r5i1p1f1_185001-202112.nc
+    - /g/data/lp01/CMIP7/CMIP/UKNCSP/UKESM1-3-LL/esm-hist/r6i1p1f1/glb/mon/tas/tavg-h2m-hxy-u/gr1.5/v20260929/tas_tavg-h2m-hxy-u_mon_glb_gr1.5_UKESM1-3-LL_esm-hist_r6i1p1f1_185001-202112.nc
+  historical:
+    - /g/data/lp01/CMIP7/CMIP/UKNCSP/UKESM1-3-LL/historical/r1i1p1f2/glb/mon/tas/tavg-h2m-hxy-u/gr1.5/v20261004/tas_tavg-h2m-hxy-u_mon_glb_gr1.5_UKESM1-3-LL_historical_r1i1p1f2_185001-202112.nc
+    - /g/data/lp01/CMIP7/CMIP/UKNCSP/UKESM1-3-LL/historical/r2i1p1f2/glb/mon/tas/tavg-h2m-hxy-u/gr1.5/v20261020/tas_tavg-h2m-hxy-u_mon_glb_gr1.5_UKESM1-3-LL_historical_r2i1p1f2_185001-202112.nc
+    - /g/data/lp01/CMIP7/CMIP/UKNCSP/UKESM1-3-LL/historical/r3i1p1f2/glb/mon/tas/tavg-h2m-hxy-u/gr1.5/v20261023/tas_tavg-h2m-hxy-u_mon_glb_gr1.5_UKESM1-3-LL_historical_r3i1p1f2_185001-202112.nc
+  esm-scen7-h:
+    - /g/data/lp01/CMIP7/ScenarioMIP/UKNCSP/UKESM1-3-LL/esm-scen7-h/r1i1p1f1/glb/mon/tas/tavg-h2m-hxy-u/gr1.5/v20260825/tas_tavg-h2m-hxy-u_mon_glb_gr1.5_UKESM1-3-LL_esm-scen7-h_r1i1p1f1_202201-210012.nc
+    - /g/data/lp01/CMIP7/ScenarioMIP/UKNCSP/UKESM1-3-LL/esm-scen7-h/r2i1p1f1/glb/mon/tas/tavg-h2m-hxy-u/gr1.5/v20260910/tas_tavg-h2m-hxy-u_mon_glb_gr1.5_UKESM1-3-LL_esm-scen7-h_r2i1p1f1_202201-210012.nc
+    - /g/data/lp01/CMIP7/ScenarioMIP/UKNCSP/UKESM1-3-LL/esm-scen7-h/r3i1p1f1/glb/mon/tas/tavg-h2m-hxy-u/gr1.5/v20260911/tas_tavg-h2m-hxy-u_mon_glb_gr1.5_UKESM1-3-LL_esm-scen7-h_r3i1p1f1_202201-210012.nc
+    - /g/data/lp01/CMIP7/ScenarioMIP/UKNCSP/UKESM1-3-LL/esm-scen7-h/r4i1p1f1/glb/mon/tas/tavg-h2m-hxy-u/gr1.5/v20260921/tas_tavg-h2m-hxy-u_mon_glb_gr1.5_UKESM1-3-LL_esm-scen7-h_r4i1p1f1_202201-210012.nc
+    - /g/data/lp01/CMIP7/ScenarioMIP/UKNCSP/UKESM1-3-LL/esm-scen7-h/r5i1p1f1/glb/mon/tas/tavg-h2m-hxy-u/gr1.5/v20260828/tas_tavg-h2m-hxy-u_mon_glb_gr1.5_UKESM1-3-LL_esm-scen7-h_r5i1p1f1_202201-210012.nc
+    - /g/data/lp01/CMIP7/ScenarioMIP/UKNCSP/UKESM1-3-LL/esm-scen7-h/r6i1p1f1/glb/mon/tas/tavg-h2m-hxy-u/gr1.5/v20260921/tas_tavg-h2m-hxy-u_mon_glb_gr1.5_UKESM1-3-LL_esm-scen7-h_r6i1p1f1_202201-210012.nc
+  scen7-h:
+    - /g/data/lp01/CMIP7/ScenarioMIP/UKNCSP/UKESM1-3-LL/scen7-h/r1i1p1f1/glb/mon/tas/tavg-h2m-hxy-u/gr1.5/v20261006/tas_tavg-h2m-hxy-u_mon_glb_gr1.5_UKESM1-3-LL_scen7-h_r1i1p1f1_202201-210012.nc
+    - /g/data/lp01/CMIP7/ScenarioMIP/UKNCSP/UKESM1-3-LL/scen7-h/r2i1p1f1/glb/mon/tas/tavg-h2m-hxy-u/gr1.5/v20261020/tas_tavg-h2m-hxy-u_mon_glb_gr1.5_UKESM1-3-LL_scen7-h_r2i1p1f1_202201-210012.nc
+    - /g/data/lp01/CMIP7/ScenarioMIP/UKNCSP/UKESM1-3-LL/scen7-h/r3i1p1f1/glb/mon/tas/tavg-h2m-hxy-u/gr1.5/v20261014/tas_tavg-h2m-hxy-u_mon_glb_gr1.5_UKESM1-3-LL_scen7-h_r3i1p1f1_202201-210012.nc
+
+

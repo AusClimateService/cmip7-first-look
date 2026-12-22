@@ -1,0 +1,47 @@
+pr:
+  historical:
+    - /g/data/lp01/CMIP6/CMIP/MIROC/MIROC-ES2L/historical/r1i1p1f2/Amon/pr/gr1.5/v20190823/pr_Amon_MIROC-ES2L_historical_r1i1p1f2_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/MIROC/MIROC-ES2L/historical/r2i1p1f2/Amon/pr/gr1.5/v20190823/pr_Amon_MIROC-ES2L_historical_r2i1p1f2_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/MIROC/MIROC-ES2L/historical/r3i1p1f2/Amon/pr/gr1.5/v20190823/pr_Amon_MIROC-ES2L_historical_r3i1p1f2_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/MIROC/MIROC-ES2L/historical/r4i1p1f2/Amon/pr/gr1.5/v20200318/pr_Amon_MIROC-ES2L_historical_r4i1p1f2_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/MIROC/MIROC-ES2L/historical/r5i1p1f2/Amon/pr/gr1.5/v20200318/pr_Amon_MIROC-ES2L_historical_r5i1p1f2_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/MIROC/MIROC-ES2L/historical/r6i1p1f2/Amon/pr/gr1.5/v20200318/pr_Amon_MIROC-ES2L_historical_r6i1p1f2_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/MIROC/MIROC-ES2L/historical/r7i1p1f2/Amon/pr/gr1.5/v20200318/pr_Amon_MIROC-ES2L_historical_r7i1p1f2_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/MIROC/MIROC-ES2L/historical/r8i1p1f2/Amon/pr/gr1.5/v20200318/pr_Amon_MIROC-ES2L_historical_r8i1p1f2_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/MIROC/MIROC-ES2L/historical/r9i1p1f2/Amon/pr/gr1.5/v20200318/pr_Amon_MIROC-ES2L_historical_r9i1p1f2_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/MIROC/MIROC-ES2L/historical/r10i1p1f2/Amon/pr/gr1.5/v20200318/pr_Amon_MIROC-ES2L_historical_r10i1p1f2_gr1.5_185001-201412.nc
+  ssp370:
+    - /g/data/lp01/CMIP6/ScenarioMIP/MIROC/MIROC-ES2L/ssp370/r1i1p1f2/Amon/pr/gr1.5/v20190823/pr_Amon_MIROC-ES2L_ssp370_r1i1p1f2_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/MIROC/MIROC-ES2L/ssp370/r2i1p1f2/Amon/pr/gr1.5/v20201222/pr_Amon_MIROC-ES2L_ssp370_r2i1p1f2_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/MIROC/MIROC-ES2L/ssp370/r3i1p1f2/Amon/pr/gr1.5/v20201222/pr_Amon_MIROC-ES2L_ssp370_r3i1p1f2_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/MIROC/MIROC-ES2L/ssp370/r4i1p1f2/Amon/pr/gr1.5/v20201222/pr_Amon_MIROC-ES2L_ssp370_r4i1p1f2_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/MIROC/MIROC-ES2L/ssp370/r5i1p1f2/Amon/pr/gr1.5/v20201222/pr_Amon_MIROC-ES2L_ssp370_r5i1p1f2_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/MIROC/MIROC-ES2L/ssp370/r6i1p1f2/Amon/pr/gr1.5/v20201222/pr_Amon_MIROC-ES2L_ssp370_r6i1p1f2_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/MIROC/MIROC-ES2L/ssp370/r7i1p1f2/Amon/pr/gr1.5/v20201222/pr_Amon_MIROC-ES2L_ssp370_r7i1p1f2_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/MIROC/MIROC-ES2L/ssp370/r8i1p1f2/Amon/pr/gr1.5/v20201222/pr_Amon_MIROC-ES2L_ssp370_r8i1p1f2_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/MIROC/MIROC-ES2L/ssp370/r9i1p1f2/Amon/pr/gr1.5/v20201222/pr_Amon_MIROC-ES2L_ssp370_r9i1p1f2_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/MIROC/MIROC-ES2L/ssp370/r10i1p1f2/Amon/pr/gr1.5/v20201222/pr_Amon_MIROC-ES2L_ssp370_r10i1p1f2_gr1.5_201501-210012.nc
+tas:
+  historical:
+    - /g/data/lp01/CMIP6/CMIP/MIROC/MIROC-ES2L/historical/r1i1p1f2/Amon/tas/gr1.5/v20190823/tas_Amon_MIROC-ES2L_historical_r1i1p1f2_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/MIROC/MIROC-ES2L/historical/r2i1p1f2/Amon/tas/gr1.5/v20190823/tas_Amon_MIROC-ES2L_historical_r2i1p1f2_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/MIROC/MIROC-ES2L/historical/r3i1p1f2/Amon/tas/gr1.5/v20190823/tas_Amon_MIROC-ES2L_historical_r3i1p1f2_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/MIROC/MIROC-ES2L/historical/r4i1p1f2/Amon/tas/gr1.5/v20200318/tas_Amon_MIROC-ES2L_historical_r4i1p1f2_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/MIROC/MIROC-ES2L/historical/r5i1p1f2/Amon/tas/gr1.5/v20200318/tas_Amon_MIROC-ES2L_historical_r5i1p1f2_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/MIROC/MIROC-ES2L/historical/r6i1p1f2/Amon/tas/gr1.5/v20200318/tas_Amon_MIROC-ES2L_historical_r6i1p1f2_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/MIROC/MIROC-ES2L/historical/r7i1p1f2/Amon/tas/gr1.5/v20200318/tas_Amon_MIROC-ES2L_historical_r7i1p1f2_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/MIROC/MIROC-ES2L/historical/r8i1p1f2/Amon/tas/gr1.5/v20200318/tas_Amon_MIROC-ES2L_historical_r8i1p1f2_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/MIROC/MIROC-ES2L/historical/r9i1p1f2/Amon/tas/gr1.5/v20200318/tas_Amon_MIROC-ES2L_historical_r9i1p1f2_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/MIROC/MIROC-ES2L/historical/r10i1p1f2/Amon/tas/gr1.5/v20200318/tas_Amon_MIROC-ES2L_historical_r10i1p1f2_gr1.5_185001-201412.nc
+  ssp370:
+    - /g/data/lp01/CMIP6/ScenarioMIP/MIROC/MIROC-ES2L/ssp370/r1i1p1f2/Amon/tas/gr1.5/v20190823/tas_Amon_MIROC-ES2L_ssp370_r1i1p1f2_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/MIROC/MIROC-ES2L/ssp370/r2i1p1f2/Amon/tas/gr1.5/v20201222/tas_Amon_MIROC-ES2L_ssp370_r2i1p1f2_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/MIROC/MIROC-ES2L/ssp370/r3i1p1f2/Amon/tas/gr1.5/v20201222/tas_Amon_MIROC-ES2L_ssp370_r3i1p1f2_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/MIROC/MIROC-ES2L/ssp370/r4i1p1f2/Amon/tas/gr1.5/v20201222/tas_Amon_MIROC-ES2L_ssp370_r4i1p1f2_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/MIROC/MIROC-ES2L/ssp370/r5i1p1f2/Amon/tas/gr1.5/v20201222/tas_Amon_MIROC-ES2L_ssp370_r5i1p1f2_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/MIROC/MIROC-ES2L/ssp370/r6i1p1f2/Amon/tas/gr1.5/v20201222/tas_Amon_MIROC-ES2L_ssp370_r6i1p1f2_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/MIROC/MIROC-ES2L/ssp370/r7i1p1f2/Amon/tas/gr1.5/v20201222/tas_Amon_MIROC-ES2L_ssp370_r7i1p1f2_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/MIROC/MIROC-ES2L/ssp370/r8i1p1f2/Amon/tas/gr1.5/v20201222/tas_Amon_MIROC-ES2L_ssp370_r8i1p1f2_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/MIROC/MIROC-ES2L/ssp370/r9i1p1f2/Amon/tas/gr1.5/v20201222/tas_Amon_MIROC-ES2L_ssp370_r9i1p1f2_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/MIROC/MIROC-ES2L/ssp370/r10i1p1f2/Amon/tas/gr1.5/v20201222/tas_Amon_MIROC-ES2L_ssp370_r10i1p1f2_gr1.5_201501-210012.nc
+

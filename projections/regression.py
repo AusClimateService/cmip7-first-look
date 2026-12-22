@@ -10,7 +10,7 @@ import xarray as xr
 import cmdline_provenance as cmdprov
 
 
-cmip7_esm_models = ['EC-Earth3-ESM-1-1',]
+time_coder = xr.coders.CFDatetimeCoder(use_cftime=True)
 
 
 def annual_aggregation(da):
@@ -50,9 +50,9 @@ def temporal_aggregation(infiles, project):
     da_list = []
     for run_file_group in infiles:
         run = get_run(run_file_group[0], project)
-        ds = xr.open_mfdataset(run_file_group, combine="nested", concat_dim="time")
+        ds = xr.open_mfdataset(run_file_group, combine="nested", concat_dim="time", decode_times=time_coder)
         ds = ds.drop_duplicates(dim="time")
-        ds = ds.sel(time=slice('1850-01-01', '2100-12-31'))
+        ds = ds.sel(time=slice('1850-01-01', '2100-12-30'))
         ds['pr'] = ds['pr'] * 86400
         ds['pr'] = ds['pr'] * ds.time.dt.days_in_month
         ds['pr'].attrs['units'] = 'mm'
@@ -72,9 +72,9 @@ def calc_annual_gmst(infiles, project):
     da_list = []
     for run_file_group in infiles:
         run = get_run(run_file_group[0], project)
-        ds = xr.open_mfdataset(run_file_group, combine="nested", concat_dim="time")
+        ds = xr.open_mfdataset(run_file_group, combine="nested", concat_dim="time", decode_times=time_coder)
         ds = ds.drop_duplicates(dim="time")
-        ds = ds.sel(time=slice('1850-01-01', '2100-12-31'))
+        ds = ds.sel(time=slice('1850-01-01', '2100-12-30'))
     
         spatial_weights = np.cos(np.deg2rad(ds['lat']))
         gmst = ds['tas'].weighted(spatial_weights).mean(dim=('lat', 'lon'), keep_attrs=True)
@@ -102,6 +102,7 @@ def linear_regression(da_pr, da_pr_ave, annual_gmst):
         pr_vs_gmst_run = da_pr_run.assign_coords(gmst=('year', annual_gmst_run.data)).swap_dims({'year': 'gmst'})
         pr_vs_gmst_list.append(pr_vs_gmst_run)
     pr_vs_gmst = xr.concat(pr_vs_gmst_list, dim="gmst")
+    pr_vs_gmst = pr_vs_gmst.dropna(dim='gmst')
 
     fit = pr_vs_gmst.polyfit(dim='gmst', deg=1)
     slope = fit.polyfit_coefficients.sel(degree=1)
@@ -134,7 +135,7 @@ def unpack_files(file_list, var, model, experiment):
     with open(file_list, 'r') as reader:
         file_dict = yaml.load(reader, Loader=yaml.BaseLoader)
 
-    hist_exp = 'esm-hist' if model in cmip7_esm_models else 'historical'
+    hist_exp = 'esm-hist' if 'esm' in experiment else 'historical'
     hist_files = file_dict[var][hist_exp]
     future_files = file_dict[var][experiment]
     file_list_zipped = list(zip(hist_files, future_files))
@@ -158,17 +159,18 @@ def get_run(file_path, project):
     return run 
 
 
-def get_details(file_list):
+def get_details(file_list, esm=False):
     """Get details from the name of the file list file"""
 
     file_list_path = Path(file_list)
     project, model = file_list_path.name.split('.')[0].split('_')
-    if model in cmip7_esm_models:
+    if esm:
+        assert project == 'CMIP7'
         experiment = 'esm-scen7-h'
     else:
         project_to_experiment = {
             'CMIP7': 'scen7-h',
-            'CMIP6': 'ssp585',
+            'CMIP6': 'ssp370',
             'CMIP5': 'rcp85',
         }
         experiment = project_to_experiment[project]
@@ -179,7 +181,7 @@ def get_details(file_list):
 def main(args):
     """Run the program."""
 
-    project, model, experiment = get_details(args.file_list)
+    project, model, experiment = get_details(args.file_list, esm=args.esm)
 
     pr_files = unpack_files(args.file_list, 'pr', model, experiment)
     da_pr = temporal_aggregation(pr_files, project)
@@ -213,6 +215,12 @@ if __name__ == '__main__':
         "file_list",
         type=str,
         help="file list for a given model (YAML file named CMIP?_<model>.yml)"
+    )
+    parser.add_argument(
+        "--esm",
+        action="store_true",
+        default=False,
+        help="Process ESM models (CMIP7 only)",
     )
     args = parser.parse_args()
     main(args)

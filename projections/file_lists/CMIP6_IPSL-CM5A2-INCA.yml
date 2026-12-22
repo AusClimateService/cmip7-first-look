@@ -1,0 +1,11 @@
+pr:
+  historical:
+    - /g/data/lp01/CMIP6/CMIP/IPSL/IPSL-CM5A2-INCA/historical/r1i1p1f1/Amon/pr/gr1.5/v20200729/pr_Amon_IPSL-CM5A2-INCA_historical_r1i1p1f1_gr1.5_185001-201412.nc
+  ssp370:
+    - /g/data/lp01/CMIP6/ScenarioMIP/IPSL/IPSL-CM5A2-INCA/ssp370/r1i1p1f1/Amon/pr/gr1.5/v20201218/pr_Amon_IPSL-CM5A2-INCA_ssp370_r1i1p1f1_gr1.5_201501-210012.nc
+tas:
+  historical:
+    - /g/data/lp01/CMIP6/CMIP/IPSL/IPSL-CM5A2-INCA/historical/r1i1p1f1/Amon/tas/gr1.5/v20200729/tas_Amon_IPSL-CM5A2-INCA_historical_r1i1p1f1_gr1.5_185001-201412.nc
+  ssp370:
+    - /g/data/lp01/CMIP6/ScenarioMIP/IPSL/IPSL-CM5A2-INCA/ssp370/r1i1p1f1/Amon/tas/gr1.5/v20201218/tas_Amon_IPSL-CM5A2-INCA_ssp370_r1i1p1f1_gr1.5_201501-210012.nc
+

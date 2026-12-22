@@ -1,0 +1,11 @@
+pr:
+  historical:
+    - /g/data/lp01/CMIP7/CMIP/NIMS-KMA/KACE-2-0-G/historical/r7i1p1f1/glb/mon/pr/tavg-u-hxy-u/gr1.5/v20261020/pr_tavg-u-hxy-u_mon_glb_gr1.5_KACE-2-0-G_historical_r7i1p1f1_185001-202112.nc
+  scen7-h:
+    - /g/data/lp01/CMIP7/ScenarioMIP/NIMS-KMA/KACE-2-0-G/scen7-h/r7i1p1f1/glb/mon/pr/tavg-u-hxy-u/gr1.5/v20261031/pr_tavg-u-hxy-u_mon_glb_gr1.5_KACE-2-0-G_scen7-h_r7i1p1f1_202201-210012.nc
+tas:
+  historical:
+    - /g/data/lp01/CMIP7/CMIP/NIMS-KMA/KACE-2-0-G/historical/r7i1p1f1/glb/mon/tas/tavg-h2m-hxy-u/gr1.5/v20261020/tas_tavg-h2m-hxy-u_mon_glb_gr1.5_KACE-2-0-G_historical_r7i1p1f1_185001-202112.nc
+  scen7-h:
+    - /g/data/lp01/CMIP7/ScenarioMIP/NIMS-KMA/KACE-2-0-G/scen7-h/r7i1p1f1/glb/mon/tas/tavg-h2m-hxy-u/gr1.5/v20261031/tas_tavg-h2m-hxy-u_mon_glb_gr1.5_KACE-2-0-G_scen7-h_r7i1p1f1_202201-210012.nc
+

@@ -1,0 +1,26 @@
+pr:
+  historical:
+    - /g/data/lp01/CMIP6/CMIP/MRI/MRI-ESM2-0/historical/r1i2p1f1/Amon/pr/gr1.5/v20191205/pr_Amon_MRI-ESM2-0_historical_r1i2p1f1_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/MRI/MRI-ESM2-0/historical/r2i1p1f1/Amon/pr/gr1.5/v20190222/pr_Amon_MRI-ESM2-0_historical_r2i1p1f1_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/MRI/MRI-ESM2-0/historical/r3i1p1f1/Amon/pr/gr1.5/v20190222/pr_Amon_MRI-ESM2-0_historical_r3i1p1f1_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/MRI/MRI-ESM2-0/historical/r4i1p1f1/Amon/pr/gr1.5/v20190222/pr_Amon_MRI-ESM2-0_historical_r4i1p1f1_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/MRI/MRI-ESM2-0/historical/r5i1p1f1/Amon/pr/gr1.5/v20190222/pr_Amon_MRI-ESM2-0_historical_r5i1p1f1_gr1.5_185001-201412.nc
+  ssp370:
+    - /g/data/lp01/CMIP6/ScenarioMIP/MRI/MRI-ESM2-0/ssp370/r1i1p1f1/Amon/pr/gr1.5/v20190222/pr_Amon_MRI-ESM2-0_ssp370_r1i1p1f1_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/MRI/MRI-ESM2-0/ssp370/r2i1p1f1/Amon/pr/gr1.5/v20190927/pr_Amon_MRI-ESM2-0_ssp370_r2i1p1f1_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/MRI/MRI-ESM2-0/ssp370/r3i1p1f1/Amon/pr/gr1.5/v20190927/pr_Amon_MRI-ESM2-0_ssp370_r3i1p1f1_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/MRI/MRI-ESM2-0/ssp370/r4i1p1f1/Amon/pr/gr1.5/v20190927/pr_Amon_MRI-ESM2-0_ssp370_r4i1p1f1_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/MRI/MRI-ESM2-0/ssp370/r5i1p1f1/Amon/pr/gr1.5/v20190927/pr_Amon_MRI-ESM2-0_ssp370_r5i1p1f1_gr1.5_201501-210012.nc
+tas:
+  historical:
+    - /g/data/lp01/CMIP6/CMIP/MRI/MRI-ESM2-0/historical/r1i2p1f1/Amon/tas/gr1.5/v20191205/tas_Amon_MRI-ESM2-0_historical_r1i2p1f1_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/MRI/MRI-ESM2-0/historical/r2i1p1f1/Amon/tas/gr1.5/v20190222/tas_Amon_MRI-ESM2-0_historical_r2i1p1f1_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/MRI/MRI-ESM2-0/historical/r3i1p1f1/Amon/tas/gr1.5/v20190222/tas_Amon_MRI-ESM2-0_historical_r3i1p1f1_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/MRI/MRI-ESM2-0/historical/r4i1p1f1/Amon/tas/gr1.5/v20190222/tas_Amon_MRI-ESM2-0_historical_r4i1p1f1_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/MRI/MRI-ESM2-0/historical/r5i1p1f1/Amon/tas/gr1.5/v20190222/tas_Amon_MRI-ESM2-0_historical_r5i1p1f1_gr1.5_185001-201412.nc
+  ssp370:
+    - /g/data/lp01/CMIP6/ScenarioMIP/MRI/MRI-ESM2-0/ssp370/r1i1p1f1/Amon/tas/gr1.5/v20190222/tas_Amon_MRI-ESM2-0_ssp370_r1i1p1f1_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/MRI/MRI-ESM2-0/ssp370/r2i1p1f1/Amon/tas/gr1.5/v20190927/tas_Amon_MRI-ESM2-0_ssp370_r2i1p1f1_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/MRI/MRI-ESM2-0/ssp370/r3i1p1f1/Amon/tas/gr1.5/v20190927/tas_Amon_MRI-ESM2-0_ssp370_r3i1p1f1_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/MRI/MRI-ESM2-0/ssp370/r4i1p1f1/Amon/tas/gr1.5/v20190927/tas_Amon_MRI-ESM2-0_ssp370_r4i1p1f1_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/MRI/MRI-ESM2-0/ssp370/r5i1p1f1/Amon/tas/gr1.5/v20190927/tas_Amon_MRI-ESM2-0_ssp370_r5i1p1f1_gr1.5_201501-210012.nc

@@ -1,0 +1,19 @@
+pr:
+  historical:
+    - /g/data/lp01/CMIP6/CMIP/NCAR/CESM2-WACCM/historical/r1i1p1f1/Amon/pr/gr1.5/v20190415/pr_Amon_CESM2-WACCM_historical_r1i1p1f1_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/NCAR/CESM2-WACCM/historical/r2i1p1f1/Amon/pr/gr1.5/v20190415/pr_Amon_CESM2-WACCM_historical_r2i1p1f1_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/NCAR/CESM2-WACCM/historical/r3i1p1f1/Amon/pr/gr1.5/v20190415/pr_Amon_CESM2-WACCM_historical_r3i1p1f1_gr1.5_185001-201412.nc
+  ssp370:
+    - /g/data/lp01/CMIP6/ScenarioMIP/NCAR/CESM2-WACCM/ssp370/r1i1p1f1/Amon/pr/gr1.5/v20190815/pr_Amon_CESM2-WACCM_ssp370_r1i1p1f1_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/NCAR/CESM2-WACCM/ssp370/r2i1p1f1/Amon/pr/gr1.5/v20190815/pr_Amon_CESM2-WACCM_ssp370_r2i1p1f1_gr1.5_201501-205512.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/NCAR/CESM2-WACCM/ssp370/r3i1p1f1/Amon/pr/gr1.5/v20190815/pr_Amon_CESM2-WACCM_ssp370_r3i1p1f1_gr1.5_201501-205512.nc
+tas:
+  historical:
+    - /g/data/lp01/CMIP6/CMIP/NCAR/CESM2-WACCM/historical/r1i1p1f1/Amon/tas/gr1.5/v20190227/tas_Amon_CESM2-WACCM_historical_r1i1p1f1_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/NCAR/CESM2-WACCM/historical/r2i1p1f1/Amon/tas/gr1.5/v20190227/tas_Amon_CESM2-WACCM_historical_r2i1p1f1_gr1.5_185001-201412.nc
+    - /g/data/lp01/CMIP6/CMIP/NCAR/CESM2-WACCM/historical/r3i1p1f1/Amon/tas/gr1.5/v20190227/tas_Amon_CESM2-WACCM_historical_r3i1p1f1_gr1.5_185001-201412.nc
+  ssp370:
+    - /g/data/lp01/CMIP6/ScenarioMIP/NCAR/CESM2-WACCM/ssp370/r1i1p1f1/Amon/tas/gr1.5/v20190815/tas_Amon_CESM2-WACCM_ssp370_r1i1p1f1_gr1.5_201501-210012.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/NCAR/CESM2-WACCM/ssp370/r2i1p1f1/Amon/tas/gr1.5/v20190815/tas_Amon_CESM2-WACCM_ssp370_r2i1p1f1_gr1.5_201501-205512.nc
+    - /g/data/lp01/CMIP6/ScenarioMIP/NCAR/CESM2-WACCM/ssp370/r3i1p1f1/Amon/tas/gr1.5/v20190815/tas_Amon_CESM2-WACCM_ssp370_r3i1p1f1_gr1.5_201501-205512.nc
+
