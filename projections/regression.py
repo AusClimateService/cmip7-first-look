@@ -147,9 +147,9 @@ def get_run(file_path, project):
     """Get the run from the file name."""
 
     run_pattern = {
-        'CMIP7': 'r\d+i\dp\df\d',
-        'CMIP6': 'r\d+i\dp\df\d',
-        'CMIP5': 'r\d+i\dp\d',
+        'CMIP7': r'r\d+i\dp\df\d',
+        'CMIP6': r'r\d+i\dp\df\d',
+        'CMIP5': r'r\d+i\dp\d',
     }
     file_name = Path(file_path).name
     match = re.search(run_pattern[project], file_name)
@@ -200,7 +200,7 @@ def main(args):
     pr_vs_gmst.attrs['runs'] = ', '.join(da_pr['run'].values)
     history_log = cmdprov.new_log(code_url='https://github.com/AusClimateService/cmip7-first-look')
     pr_vs_gmst.attrs['history'] = history_log
-    outfile = f'/g/data/xv83/dbi599/cmip7-first-look/pr-vs-gmst_{project}_{model}_{experiment}.nc'
+    outfile = f'/g/data/xv83/dbi599/cmip7-first-look/regression/pr-vs-gmst_{project}_{model}_{experiment}.nc'
     pr_vs_gmst.to_netcdf(outfile)
     print(outfile)
 
