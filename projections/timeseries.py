@@ -9,7 +9,8 @@ import numpy as np
 import xarray as xr
 import cmdline_provenance as cmdprov
 
-
+historical_experiments = ['historical', 'esm-hist']
+future_experiments = ['rcp85', 'ssp370', 'ssp585', 'scen7-h', 'esm-scen7-h']
 time_coder = xr.coders.CFDatetimeCoder(use_cftime=True)
 
 
@@ -88,7 +89,7 @@ def unit_conversion(da):
     return da
 
 
-def temporal_aggregation(infiles, variable, project):
+def temporal_aggregation(infiles, variable, project, experiment):
     """Read and temporally aggregate precipitation data"""
 
     da_list = []
@@ -101,6 +102,13 @@ def temporal_aggregation(infiles, variable, project):
             pass
         ds = ds.drop_duplicates(dim='time')
         ds = ds.sel(time=slice('1850-01-01', '2100-12-30'))
+        years = ds['time'].dt.year.values
+        if (experiment in historical_experiments) and (years[0] > 1865):
+            print(f'Skipping {run_file}: starts late at year {years[0]}')
+            continue
+        elif (experiment in future_experiments) and (years[-1] < 2097):
+            print(f'Skipping {run_file}: ends early at year {years[-1]}')
+            continue
         da = unit_conversion(ds[variable])
         da_annual = annual_aggregation(da)
         da_seasonal_list = seasonal_aggregation(da)
@@ -154,7 +162,7 @@ def main(args):
     project, model = get_details(args.file_list)
 
     infiles = unpack_files(args.file_list, args.variable, model, args.experiment)
-    da_timeseries = temporal_aggregation(infiles, args.variable, project)
+    da_timeseries = temporal_aggregation(infiles, args.variable, project, args.experiment)
     da_timeseries = da_timeseries.compute()
     run_list = ', '.join(da_timeseries['run'].values)
     da_timeseries = da_timeseries.mean(dim='run', keep_attrs=True)
@@ -191,6 +199,7 @@ if __name__ == '__main__':
     parser.add_argument(
         "experiment",
         type=str,
+        choices=historical_experiments + future_experiments,
         help="experimenet to process"
     )
     args = parser.parse_args()
